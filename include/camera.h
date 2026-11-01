@@ -14,21 +14,22 @@
 // defines, pins
 // TODO: add final values for these
 // first data port
-#define PIN_D0 1
+#define CAM_D0 1
 
 // clock ports
-#define PIN_XCLK 2
-#define PIN_PCLK 3
-#define PIN_HREF 4
-#define PIN_VSYNC 5
+#define CAM_XCLK 2
+#define CAM_PCLK 3
+#define CAM_HREF 4
+#define CAM_VSYNC 5
 
 // system ports
-#define PIN_RESET 6
-#define PIN_PWDN 7
+// reset is actually n_rst, and will reset when low
+#define CAM_RESET 6
+#define CAM_PWDN 7
 
 // sccd com ports
-#define PIN_SDA 8
-#define PIN_SCL 9
+#define CAM_SDA 8
+#define CAM_SCL 9
 
 // connectors, SCCD is approximate to i2c
 #define CAM_SCCD i2c0
@@ -400,14 +401,17 @@ static volatile bool ready = false; // dma finished a new frame
 // pio rcv
 #define CAM_PIO pio0
 static size_t pio_state_machine = 0; // state machine number that will be responsible for running the pioasm
-static size_t dma_channel = 999; // dma that will copy frame from pio rcv to `frame_buffer`
 
 // dma
+static size_t dma_channel = 999; // dma that will copy frame from pio rcv to `frame_buffer`
 
 // functions
 
 // top level camera init
-void init_camera(void);
+void init_camera_system(void);
+
+// microcontroller side init
+void pio_dma_init(void);
 
 // set camera params
 // mode: 0=DONTCHANGE, 1=VGA, 2=QVGA, 3=QQVGA
@@ -428,3 +432,8 @@ void set_size_mode(int mode);
 
 // set camera output format mode
 void set_output_format(int mode);
+
+// camera helper functions
+int write_to_cam_reg(OV7670_command command);
+int read_from_cam_reg(uint8_t reg);
+int write_list_to_cam(OV7670_command* list);
