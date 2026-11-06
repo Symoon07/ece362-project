@@ -5726,7 +5726,7 @@
 					)
 				)
 			)
-			(property "Footprint" "STA_RMCF0603_STP"
+			(property "Footprint" "PiDigiCamFoot:R_0603"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -10955,16 +10955,6 @@
 	)
 	(wire
 		(pts
-			(xy 255.27 170.18) (xy 255.27 171.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "40ac39f2-656c-4f0f-b6e7-a85816f82e9a")
-	)
-	(wire
-		(pts
 			(xy 341.63 123.19) (xy 341.63 127)
 		)
 		(stroke
@@ -11632,6 +11622,16 @@
 			(type default)
 		)
 		(uuid "b64dd772-04da-4486-986e-ba84b2bc3853")
+	)
+	(wire
+		(pts
+			(xy 255.27 170.18) (xy 255.27 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b86b7ebd-71a1-443b-bf3c-a625b23059b6")
 	)
 	(wire
 		(pts
@@ -15525,6 +15525,101 @@
 		)
 	)
 	(symbol
+		(lib_id "PiDigiCam:R33_0603")
+		(at 255.27 157.48 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "34934b9d-dd2f-4672-8d4f-614bbeb60c7f")
+		(property "Reference" "R1"
+			(at 257.81 162.5599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "R33_0603"
+			(at 257.81 165.0999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "PiDigiCamFoot:R_0603"
+			(at 255.27 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "RMCF0603FT33R0"
+			(at 255.27 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 255.27 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "URL" "https://www.digikey.com/en/products/detail/stackpole-electronics-inc/RMCF0603FT33R0/1760804"
+			(at 255.27 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a182c675-6eaa-4252-aa10-ca8ac2322e3f")
+		)
+		(pin "1"
+			(uuid "40c78623-b152-4061-ae76-59cf6c3e37ca")
+		)
+		(instances
+			(project "DigiPiCam"
+				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "PiDigiCam:R1k_0603")
 		(at 237.49 68.58 90)
 		(unit 1)
@@ -16373,100 +16468,6 @@
 		)
 	)
 	(symbol
-		(lib_id "PiDigiCam:R33_0603")
-		(at 255.27 157.48 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "52846754-70cf-4dc6-bbad-abffb5f72009")
-		(property "Reference" "R1"
-			(at 248.158 161.544 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "R33_0603"
-			(at 239.522 165.354 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "STA_RMCF0603_STP"
-			(at 255.27 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "RMCF0603FT33R0"
-			(at 255.27 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 255.27 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "URL" "https://www.digikey.com/en/products/detail/stackpole-electronics-inc/RMCF0603FT33R0/1760804"
-			(at 255.27 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "de0726dd-7056-402a-8cc9-8276c24a2b8f")
-		)
-		(pin "1"
-			(uuid "258d4c78-8a39-45dc-9d2b-6650f96d1a83")
-		)
-		(instances
-			(project "DigiPiCam"
-				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
-					(reference "R1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 102.87 223.52 90)
 		(unit 1)
@@ -16990,6 +16991,94 @@
 			(project "DigiPiCam"
 				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
 					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x04_Socket")
+		(at 60.96 294.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5f7b8c6e-7045-4e40-86f7-bd81a9a75a87")
+		(property "Reference" "J7"
+			(at 62.23 294.6399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x04_Socket"
+			(at 62.23 297.1799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical"
+			(at 60.96 294.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 294.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04, script generated"
+			(at 60.96 294.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "ba76c797-6976-4cab-8f09-21de6957eca3")
+		)
+		(pin "3"
+			(uuid "5e56665a-d3a6-4683-9ef2-033b18defe9d")
+		)
+		(pin "2"
+			(uuid "5b1a4307-fefd-4ca0-bff4-5c721adac83b")
+		)
+		(pin "1"
+			(uuid "11315046-2aeb-4424-a4e4-66d2a9063b0f")
+		)
+		(instances
+			(project "DigiPiCam"
+				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
+					(reference "J7")
 					(unit 1)
 				)
 			)
@@ -21147,94 +21236,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x04_Socket")
-		(at 292.1 358.14 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "bcad719a-8557-4360-b034-2ed1e8346bcb")
-		(property "Reference" "J5"
-			(at 293.37 358.1399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x04_Socket"
-			(at 293.37 360.6799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 292.1 358.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 292.1 358.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x04, script generated"
-			(at 292.1 358.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d7b28a32-57d6-48a2-878c-91454c4c8ad9")
-		)
-		(pin "2"
-			(uuid "0b3a9d34-0711-41da-b942-812225ec37c7")
-		)
-		(pin "3"
-			(uuid "5da00454-2b7c-4953-8778-e14eebfd9b40")
-		)
-		(pin "4"
-			(uuid "ad819717-3fd6-46c0-a995-bc62e5a74088")
-		)
-		(instances
-			(project "DigiPiCam"
-				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
-					(reference "J5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 269.24 358.14 270)
 		(unit 1)
@@ -23511,6 +23512,94 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x04_Socket")
+		(at 292.1 358.14 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "df3aa8d5-8d2c-478d-9566-19fd2e192c9a")
+		(property "Reference" "J9"
+			(at 293.37 358.1399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x04_Socket"
+			(at 293.37 360.6799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical"
+			(at 292.1 358.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 292.1 358.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04, script generated"
+			(at 292.1 358.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "7e43580c-d0da-4e6a-af76-4a782b801a54")
+		)
+		(pin "3"
+			(uuid "572216de-aead-4d5c-8506-33a1aa8e1e83")
+		)
+		(pin "2"
+			(uuid "f2ad9502-b46d-4980-9b63-131ea6dc8f46")
+		)
+		(pin "1"
+			(uuid "c27c79b4-6753-4fb3-9bc5-4d108a8984a8")
+		)
+		(instances
+			(project "DigiPiCam"
+				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
+					(reference "J9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "PiDigiCam:I3.3u_0806")
 		(at 300.99 170.18 90)
 		(unit 1)
@@ -23854,94 +23943,6 @@
 			(project "DigiPiCam"
 				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
 					(reference "#PWR010")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x04_Socket")
-		(at 60.96 294.64 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "eae61c94-2469-4d4f-bc2e-b7ed4282aa40")
-		(property "Reference" "J7"
-			(at 62.23 294.6399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x04_Socket"
-			(at 62.23 297.1799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 60.96 294.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 60.96 294.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x04, script generated"
-			(at 60.96 294.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a0a22377-b1c0-450c-b48e-e1660139d7aa")
-		)
-		(pin "2"
-			(uuid "b30724bd-8713-4bd0-86ac-23928b9d9c35")
-		)
-		(pin "3"
-			(uuid "42f4c609-14cb-456f-9bd8-d1098ec8280a")
-		)
-		(pin "4"
-			(uuid "0c9e13be-31da-4775-b6de-97f77c1bcc03")
-		)
-		(instances
-			(project "DigiPiCam"
-				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
-					(reference "J7")
 					(unit 1)
 				)
 			)
