@@ -10645,16 +10645,6 @@
 		)
 		(uuid "010571a6-ea75-4b9a-a276-b2d3f1c55ad1")
 	)
-	(label "GPIO27"
-		(at 318.77 256.54 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "0915fa22-ee3c-46bc-b3e9-5469c3278f73")
-	)
 	(label "DP2"
 		(at 247.65 210.82 180)
 		(effects
@@ -10715,16 +10705,6 @@
 		)
 		(uuid "114b61e6-af1f-4a58-9bd1-f76dc0650696")
 	)
-	(label "GPIO19"
-		(at 318.77 236.22 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "11fd3f27-4560-49bc-8c90-7c6ba0c6103d")
-	)
 	(label "QSPI_SD1"
 		(at 267.97 228.6 180)
 		(effects
@@ -10744,16 +10724,6 @@
 			(justify left bottom)
 		)
 		(uuid "12fc25a4-6cb7-4da8-a480-a216c4be9c0d")
-	)
-	(label "GPIO20"
-		(at 318.77 238.76 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "13687cb3-0cd4-4757-9a57-95519f5727cd")
 	)
 	(label "GPIO29_GPS_RX"
 		(at 318.77 261.62 0)
@@ -10775,15 +10745,15 @@
 		)
 		(uuid "165e6916-9795-49a2-b14d-aa2cd36ed632")
 	)
-	(label "GPIO25"
-		(at 318.77 251.46 0)
+	(label "GPIO26"
+		(at 318.77 254 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "1cb6c80b-d761-4ff1-83ef-564de8ede417")
+		(uuid "1b7ed651-b149-4d6d-b9da-e4489f5d3c8a")
 	)
 	(label "GPIO12_CAM_VSYNC"
 		(at 318.77 218.44 0)
@@ -10804,6 +10774,16 @@
 			(justify left bottom)
 		)
 		(uuid "1e5d54db-3dd4-4708-a5a0-aac89a92e360")
+	)
+	(label "GPIO22"
+		(at 318.77 243.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1e66d0e3-57a5-41d6-b3b7-a9bfc3bf6d4f")
 	)
 	(label "GPIO11_CAM_PCLK"
 		(at 350.52 373.38 180)
@@ -10864,6 +10844,16 @@
 			(justify left bottom)
 		)
 		(uuid "24944efe-8bd7-4cc4-b984-b1b3611cc401")
+	)
+	(label "GPIO26"
+		(at 393.7 288.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "24ef4dc8-f496-4800-b347-00b47af3fa61")
 	)
 	(label "GPIO10_CAM_D7"
 		(at 318.77 213.36 0)
@@ -10975,16 +10965,6 @@
 		)
 		(uuid "3ae29801-fc36-4aca-bc88-9c6b544513aa")
 	)
-	(label "GPIO26"
-		(at 318.77 254 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3cdf6294-847c-4cfa-9c06-1c70b1f781ea")
-	)
 	(label "GPIO18_CAM_RESET"
 		(at 350.52 360.68 180)
 		(effects
@@ -11004,16 +10984,6 @@
 			(justify right bottom)
 		)
 		(uuid "44c5d3ec-5f13-4346-a38b-91608a9ccd8f")
-	)
-	(label "GPIO23"
-		(at 318.77 246.38 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "45e8f049-6ca3-456f-bd0f-1cfe37107f28")
 	)
 	(label "GPIO34_DISP_DCRS"
 		(at 318.77 274.32 0)
@@ -11085,6 +11055,16 @@
 		)
 		(uuid "4db59057-bef8-4066-9c47-4f2f6cc6a413")
 	)
+	(label "GPIO22"
+		(at 393.7 278.13 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5368d70e-da61-4411-9b2e-75d53b4a5d24")
+	)
 	(label "GPIO38_SPI0_DISP_SCK"
 		(at 151.13 372.11 180)
 		(effects
@@ -11094,6 +11074,16 @@
 			(justify right bottom)
 		)
 		(uuid "56c899e2-340a-4bef-94b3-c799f6d095bb")
+	)
+	(label "GPIO20"
+		(at 318.77 238.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "58750721-bdfc-41b1-95ed-1e0892538310")
 	)
 	(label "GPIO36_SPI0_DISP_MISO"
 		(at 318.77 279.4 0)
@@ -11105,6 +11095,16 @@
 		)
 		(uuid "5bf6cf8f-d424-4924-a9d0-15ec1b54085b")
 	)
+	(label "GPIO25"
+		(at 318.77 251.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "604cf883-a825-4054-a49b-110d3821db23")
+	)
 	(label "RUN"
 		(at 267.97 203.2 180)
 		(effects
@@ -11114,6 +11114,16 @@
 			(justify right bottom)
 		)
 		(uuid "60ee036a-8ad5-4827-9975-a3de4c95bd0b")
+	)
+	(label "GPIO19"
+		(at 318.77 236.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6919a4b9-3a04-4953-a177-1123079a5dfe")
 	)
 	(label "GPIO12_CAM_VSYNC"
 		(at 350.52 375.92 180)
@@ -11164,6 +11174,16 @@
 			(justify left bottom)
 		)
 		(uuid "72793578-385f-4f0c-93e8-b069931b5ceb")
+	)
+	(label "GPIO19"
+		(at 393.7 270.51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "74e0f0ad-2f4a-4e82-a01d-bdc370ab4478")
 	)
 	(label "DISP_LED"
 		(at 121.92 374.65 270)
@@ -11235,6 +11255,16 @@
 		)
 		(uuid "8a68a9bd-bc70-46a3-9e99-e814944b085d")
 	)
+	(label "GPIO24"
+		(at 393.7 283.21 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "921f8210-6151-4301-ac00-aca8fe747b87")
+	)
 	(label "GPIO6_CAM_D3"
 		(at 350.52 365.76 180)
 		(effects
@@ -11264,6 +11294,16 @@
 			(justify left bottom)
 		)
 		(uuid "975c207b-8908-40b2-9815-bb778a214dff")
+	)
+	(label "GPIO27"
+		(at 318.77 256.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "99a1b5fa-2b92-4852-a43a-66df0ef876c4")
 	)
 	(label "GPIO40_SPI1_SD_SCK"
 		(at 210.82 365.76 180)
@@ -11365,6 +11405,16 @@
 		)
 		(uuid "aa258a75-8b0d-49ae-b0dd-767d4d1507ec")
 	)
+	(label "GPIO21"
+		(at 318.77 241.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ac6da6c0-b466-44a2-a267-a04863effc85")
+	)
 	(label "GPIO9_CAM_D6"
 		(at 363.22 370.84 0)
 		(effects
@@ -11374,16 +11424,6 @@
 			(justify left bottom)
 		)
 		(uuid "acd69a75-df7a-422e-b9fa-89236017fb5d")
-	)
-	(label "GPIO21"
-		(at 318.77 241.3 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "af4a93c2-635c-4fd1-bf67-2ae45604dfd5")
 	)
 	(label "DN2"
 		(at 90.17 228.6 0)
@@ -11465,6 +11505,16 @@
 		)
 		(uuid "b8589886-1034-496b-abc7-cc5ac34f161d")
 	)
+	(label "GPIO20"
+		(at 393.7 273.05 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bc1615e2-71fe-4499-aa48-385157c90dd4")
+	)
 	(label "QSPI_SD2"
 		(at 445.77 241.3 180)
 		(effects
@@ -11474,6 +11524,16 @@
 			(justify right bottom)
 		)
 		(uuid "bd01f471-e527-4419-87a3-8d489a6f13aa")
+	)
+	(label "GPIO24"
+		(at 318.77 248.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bfaa3413-bb74-4363-bd10-986e100fa793")
 	)
 	(label "GPIO40_SPI1_SD_MISO"
 		(at 210.82 363.22 180)
@@ -11575,16 +11635,6 @@
 		)
 		(uuid "d4bf3b0e-2ca5-4095-b939-6c5d0ba004f2")
 	)
-	(label "GPIO24"
-		(at 318.77 248.92 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d51a43d4-a7af-46c2-b286-987841a45f56")
-	)
 	(label "GPIO35_DISP_RESET"
 		(at 151.13 364.49 180)
 		(effects
@@ -11635,6 +11685,16 @@
 		)
 		(uuid "daa29f63-c510-4e23-bcf7-cb12c0134de2")
 	)
+	(label "GPIO27"
+		(at 393.7 290.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "db2e9e58-1008-41ed-8098-54add5ad0d1b")
+	)
 	(label "QSPI_SD3"
 		(at 496.57 238.76 0)
 		(effects
@@ -11665,6 +11725,16 @@
 		)
 		(uuid "dd754c38-6496-4abb-a31e-24a7d1cc28c8")
 	)
+	(label "GPIO23"
+		(at 393.7 280.67 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e04fcb27-a242-45f2-8775-bacc7333d9c6")
+	)
 	(label "GPIO15_CAM_PWRDN"
 		(at 363.22 360.68 0)
 		(effects
@@ -11675,15 +11745,15 @@
 		)
 		(uuid "e151a8aa-c876-44cf-afad-303366d8b9f6")
 	)
-	(label "GPIO22"
-		(at 318.77 243.84 0)
+	(label "GPIO21"
+		(at 393.7 275.59 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "ee116831-3398-48f6-9c3e-47cc21a11402")
+		(uuid "e2904b10-120a-4d9d-a7f5-3ae8c975cf1d")
 	)
 	(label "GPIO37_SPI0_DISP_CSN"
 		(at 151.13 361.95 180)
@@ -11705,6 +11775,16 @@
 		)
 		(uuid "f681ac5c-439c-45fc-a7dc-3c941c6c8ac6")
 	)
+	(label "GPIO23"
+		(at 318.77 246.38 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f6bf7e85-584e-487a-904f-8c753053c5ed")
+	)
 	(label "GPIO34_DISP_DCRS"
 		(at 151.13 367.03 180)
 		(effects
@@ -11714,6 +11794,16 @@
 			(justify right bottom)
 		)
 		(uuid "f961588c-4291-4d13-a587-fcb9a29887b7")
+	)
+	(label "GPIO25"
+		(at 393.7 285.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fecc86cf-3a00-4a4c-94f2-6b6ab81d42c0")
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x07_Pin")
