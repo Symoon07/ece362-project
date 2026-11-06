@@ -1444,6 +1444,454 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector_Generic:Conn_02x06_Counter_Clockwise"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 1.27 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_02x06_Counter_Clockwise"
+				(at 1.27 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, double row, 02x06, counter clockwise pin numbering scheme (similar to DIP package numbering), script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_2x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_02x06_Counter_Clockwise_1_1"
+				(rectangle
+					(start -1.27 6.35)
+					(end 3.81 -8.89)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 5.207)
+					(end 0 4.953)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -7.493)
+					(end 0 -7.747)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 5.207)
+					(end 2.54 4.953)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 2.667)
+					(end 2.54 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 0.127)
+					(end 2.54 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 -2.413)
+					(end 2.54 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 -4.953)
+					(end 2.54 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 -7.493)
+					(end 2.54 -7.747)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 5.08 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -7.62 0)
+					(length 3.81)
+					(name "Pin_6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -7.62 180)
+					(length 3.81)
+					(name "Pin_7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -5.08 180)
+					(length 3.81)
+					(name "Pin_8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -2.54 180)
+					(length 3.81)
+					(name "Pin_9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 3.81)
+					(name "Pin_10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 2.54 180)
+					(length 3.81)
+					(name "Pin_11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 5.08 180)
+					(length 3.81)
+					(name "Pin_12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector_Generic:Conn_02x09_Odd_Even"
 			(pin_names
 				(offset 1.016)
@@ -2770,24 +3218,6 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 0 0)
-					(length 7.62)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
 					(at 0 -2.54 0)
 					(length 7.62)
 					(name "2"
@@ -2834,6 +3264,26 @@
 						)
 					)
 					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "12Mhz_Crystal_1_1"
+				(pin output line
+					(at 0 0 0)
+					(length 7.62)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2990,7 +3440,9 @@
 						(type none)
 					)
 				)
-				(pin bidirectional line
+			)
+			(symbol "3V3LDO_1_1"
+				(pin power_in line
 					(at 0 -16.51 90)
 					(length 7.62)
 					(name "ADJUST/GROUND"
@@ -3008,7 +3460,7 @@
 						)
 					)
 				)
-				(pin output line
+				(pin unspecified line
 					(at 25.4 1.27 180)
 					(length 7.62)
 					(name "OUTPUT"
@@ -3026,7 +3478,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin power_in line
 					(at -24.13 0 0)
 					(length 7.62)
 					(name "INPUT"
@@ -3044,9 +3496,7 @@
 						)
 					)
 				)
-			)
-			(symbol "3V3LDO_1_1"
-				(pin output line
+				(pin power_out line
 					(at 25.4 -2.54 180)
 					(length 7.62)
 					(name "OUTPUT"
@@ -3653,7 +4103,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "GRM188R61E475KE11D"
+			(property "Datasheet" "GRM1555C1H150JA01D"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3676,7 +4126,7 @@
 					)
 				)
 			)
-			(property "URL" "https://www.digikey.com/en/products/detail/murata-electronics/GRM188R61E475KE11D/3900465"
+			(property "URL" "https://www.digikey.com/en/products/detail/murata-electronics/GRM1555C1H150JA01D/2791374"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3687,7 +4137,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "GRM188R61E475KE11D"
+			(property "ki_keywords" "GRM1555C1H150JA01D"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -7856,7 +8306,9 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+			)
+			(symbol "TH_button_1_1"
+				(pin bidirectional line
 					(at 0 0 0)
 					(length 7.62)
 					(name "1"
@@ -7874,7 +8326,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 0 -7.62 0)
 					(length 7.62)
 					(name "2"
@@ -7892,7 +8344,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 40.64 0 180)
 					(length 7.62)
 					(name "3"
@@ -7910,7 +8362,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 40.64 -7.62 180)
 					(length 7.62)
 					(name "4"
@@ -8123,24 +8575,6 @@
 						)
 					)
 				)
-				(pin power_in line
-					(at 20.32 10.16 180)
-					(length 5.08)
-					(name "VBUS"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "A4_B9"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
 				(pin bidirectional line
 					(at -20.32 5.08 0)
 					(length 5.08)
@@ -8224,24 +8658,6 @@
 						)
 					)
 					(number "B1_A12"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 20.32 7.62 180)
-					(length 5.08)
-					(name "VBUS__1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "B4_A9"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -8389,6 +8805,441 @@
 						(effects
 							(font
 								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(symbol "USB_C_Port_1_0"
+				(pin power_out line
+					(at 20.32 10.16 180)
+					(length 5.08)
+					(name "VBUS"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "A4_B9"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 20.32 7.62 180)
+					(length 5.08)
+					(name "VBUS__1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "B4_A9"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "TH_button_1"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 20.32 10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Value" "TH_button"
+				(at 20.32 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Footprint" "PiDigiCamFoot:TH_button"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "1825910-6"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "URL" "https://www.digikey.com/en/products/detail/te-connectivity-alcoswitch-switches/1825910-6/1632536"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "1825910-6"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SW4_1825910-B_TEC"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TH_button_1_0_1"
+				(polyline
+					(pts
+						(xy 7.62 5.08) (xy 7.62 -12.7)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 0) (xy 12.065 0)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -7.62) (xy 12.065 -7.62)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -12.7) (xy 33.02 -12.7)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 12.7 0)
+					(radius 0.635)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 12.7 -0.635) (xy 12.7 -6.985)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 12.7 -3.81) (xy 17.145 -3.81)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 12.7 -7.62)
+					(radius 0.635)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 17.78 -3.81)
+					(radius 0.635)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 18.415 -3.81) (xy 22.86 -1.27)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 22.86 -3.81)
+					(radius 0.635)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 27.94 0)
+					(radius 0.635)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 27.94 -0.635) (xy 27.94 -6.985)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 27.94 -3.81) (xy 23.495 -3.81)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 27.94 -7.62)
+					(radius 0.635)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 33.02 5.08) (xy 7.62 5.08)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 33.02 0) (xy 28.575 0)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 33.02 -7.62) (xy 28.575 -7.62)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 33.02 -12.7) (xy 33.02 5.08)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TH_button_1_1_1"
+				(pin bidirectional line
+					(at 0 0 0)
+					(length 7.62)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 0 -7.62 0)
+					(length 7.62)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 40.64 0 180)
+					(length 7.62)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 40.64 -7.62 180)
+					(length 7.62)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
 							)
 						)
 					)
@@ -8789,6 +9640,121 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:VBUS"
 			(power global)
 			(pin_numbers
@@ -8938,6 +9904,16 @@
 			)
 		)
 		(uuid "03d58a64-1a86-4ec5-87dc-67c27022b7a6")
+	)
+	(text "Buttons\n(arrange in pattern)"
+		(exclude_from_sim no)
+		(at 434.848 326.136 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+		)
+		(uuid "0635e0d3-d88f-47a0-bb60-7981cd52ca58")
 	)
 	(text "Camera (OV7670 i2c + custom)"
 		(exclude_from_sim no)
@@ -9211,6 +10187,16 @@
 		)
 		(uuid "d259064f-c2dc-49d5-96df-05342f6fe297")
 	)
+	(text "Extra Pins"
+		(exclude_from_sim no)
+		(at 539.496 325.628 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+		)
+		(uuid "d9e61e57-3a53-4453-a7b2-c0319012b595")
+	)
 	(text "connect with wires"
 		(exclude_from_sim no)
 		(at 80.772 357.124 0)
@@ -9254,22 +10240,22 @@
 		(uuid "0b345527-b022-43d1-9ea4-01a06ff8e035")
 	)
 	(junction
+		(at 90.17 215.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "10a58e41-59f5-4fc9-959c-629a8f01193c")
+	)
+	(junction
 		(at 496.57 227.33)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "15590f0f-b967-475c-b741-5aa74b326526")
 	)
 	(junction
-		(at 90.17 238.76)
+		(at 461.01 314.96)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "1569741d-addc-4071-8270-450774fb61f3")
-	)
-	(junction
-		(at 191.77 50.8)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "182f3ed1-ee89-479e-bd87-59a4b1e90f27")
+		(uuid "19243ab5-0343-4247-b153-1ffbcfa1b0ad")
 	)
 	(junction
 		(at 237.49 50.8)
@@ -9278,16 +10264,52 @@
 		(uuid "1e9b0412-8a04-4884-95b7-2acbb7044fa3")
 	)
 	(junction
+		(at 191.77 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "22c6308b-46f8-487d-aefd-94a122265862")
+	)
+	(junction
+		(at 90.17 241.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "28d0fc96-ff88-42cd-91d0-b8acc482d750")
+	)
+	(junction
+		(at 430.53 391.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "291eec52-ab7f-4a30-86e3-e0ba5f8f473c")
+	)
+	(junction
 		(at 359.41 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "295cac08-0069-41a9-9e17-26f1ca91111f")
 	)
 	(junction
+		(at 481.33 289.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "33adad50-c3d5-4f56-8428-fcddb3a314b2")
+	)
+	(junction
 		(at 354.33 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3762b8ba-49fd-4c74-9c73-7d2043281350")
+	)
+	(junction
+		(at 403.86 394.97)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "37acbbc4-0bd2-4706-9daa-99bd5a0cd270")
+	)
+	(junction
+		(at 363.22 394.97)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3c9d9961-2433-4da6-953f-a8ca18582521")
 	)
 	(junction
 		(at 280.67 176.53)
@@ -9320,10 +10342,22 @@
 		(uuid "48c680ad-d29d-4204-b595-d7d8d69115e5")
 	)
 	(junction
+		(at 90.17 246.38)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "49ab5155-9e6a-4b9a-95f0-d233948c9f5d")
+	)
+	(junction
 		(at 415.29 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "58539b27-1534-48c8-9c16-ae4e81fc5741")
+	)
+	(junction
+		(at 501.65 314.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5b9997cb-def9-41bf-bc65-a98c496b6e75")
 	)
 	(junction
 		(at 308.61 152.4)
@@ -9332,10 +10366,28 @@
 		(uuid "60ae3793-be52-4d8d-aa7f-f226f9126e96")
 	)
 	(junction
+		(at 90.17 238.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "635b30f0-616d-4491-be83-f412a6b18a26")
+	)
+	(junction
+		(at 454.66 347.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "698ce68b-7ed7-4440-8834-39801e773828")
+	)
+	(junction
 		(at 298.45 52.07)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6c723ba4-78f5-4a7f-b0a0-2af1ae8b9ced")
+	)
+	(junction
+		(at 363.22 402.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6d20815e-9600-4576-b884-e1a9bec7a4aa")
 	)
 	(junction
 		(at 288.29 154.94)
@@ -9362,16 +10414,40 @@
 		(uuid "7472ab20-0074-4091-b4bf-482baa79b253")
 	)
 	(junction
-		(at 90.17 248.92)
+		(at 440.69 289.56)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "8280d7ee-db8c-4bd5-b780-0bf5756d9a0b")
+		(uuid "82494f2a-da10-4bbb-89ba-600aeddbaa58")
 	)
 	(junction
 		(at 90.17 243.84)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "9b9befff-f328-4f21-9ebb-59916c87918b")
+		(uuid "82abd64f-24bc-4358-8e92-2adc84ade76d")
+	)
+	(junction
+		(at 267.97 171.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8655ef05-e3e1-45c8-af08-faf8c05a5c05")
+	)
+	(junction
+		(at 471.17 383.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8a2be506-1357-4f19-8aac-b5256004983c")
+	)
+	(junction
+		(at 430.53 383.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8af48659-1660-424a-a3af-e3c291f51ecd")
+	)
+	(junction
+		(at 367.03 243.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a4a43efa-c912-4f59-8ed0-fed643238031")
 	)
 	(junction
 		(at 247.65 207.01)
@@ -9392,16 +10468,10 @@
 		(uuid "abb6e058-fb9b-4461-886a-e394c2b231d0")
 	)
 	(junction
-		(at 90.17 215.9)
+		(at 495.3 347.98)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "ac72c436-3be6-4f6e-918c-3fef3824b2d6")
-	)
-	(junction
-		(at 367.03 243.84)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b14d355c-1fdf-44a2-add1-4de827fa15ea")
+		(uuid "b4f86cbd-2c39-43b6-9749-a30c8293139c")
 	)
 	(junction
 		(at 255.27 171.45)
@@ -9416,10 +10486,10 @@
 		(uuid "c3a82800-e0cf-41c8-9710-9332559ddc27")
 	)
 	(junction
-		(at 90.17 246.38)
+		(at 304.8 152.4)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "d001dd44-8204-497d-83b6-0f73db2cbc3e")
+		(uuid "cf33e5d6-64ec-4802-8a0c-6bf355598fe9")
 	)
 	(junction
 		(at 116.84 213.36)
@@ -9428,16 +10498,34 @@
 		(uuid "d432a428-c391-4fe8-8be4-e61edcb063a7")
 	)
 	(junction
-		(at 90.17 241.3)
+		(at 461.01 322.58)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "d9295f39-dd05-4586-852b-bf18b211f170")
+		(uuid "eab8f769-8155-43fa-b3a9-31d0859aa076")
+	)
+	(junction
+		(at 440.69 297.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ec1c7039-f2fc-4e83-ae9c-062c9880f1aa")
 	)
 	(junction
 		(at 332.74 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ec3a2292-5ca3-4208-86b4-49e5c6391100")
+	)
+	(junction
+		(at 454.66 355.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f2cd35f0-b383-4643-86dd-09714d8d3a0e")
+	)
+	(junction
+		(at 90.17 248.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f9812822-c7cd-4c53-883a-47946fed3b88")
 	)
 	(no_connect
 		(at 90.17 231.14)
@@ -9477,7 +10565,7 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 215.9) (xy 90.17 218.44)
+			(xy 90.17 213.36) (xy 90.17 215.9)
 		)
 		(stroke
 			(width 0)
@@ -9547,6 +10635,26 @@
 	)
 	(wire
 		(pts
+			(xy 461.01 314.96) (xy 461.01 322.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d227db6-97a1-4709-81cb-0d2b9927e7c3")
+	)
+	(wire
+		(pts
+			(xy 403.86 388.62) (xy 403.86 394.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d777263-a14f-40e7-8c8f-25ba3ed8562e")
+	)
+	(wire
+		(pts
 			(xy 377.19 123.19) (xy 377.19 127)
 		)
 		(stroke
@@ -9564,6 +10672,36 @@
 			(type default)
 		)
 		(uuid "10913dae-623a-4027-8a00-3805ea32d2d3")
+	)
+	(wire
+		(pts
+			(xy 450.85 347.98) (xy 454.66 347.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10e92308-314c-4d8f-83a8-f13bf5f998cc")
+	)
+	(wire
+		(pts
+			(xy 367.03 236.22) (xy 367.03 243.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "14456f5c-4276-4b03-a97f-20c34e82e8a3")
+	)
+	(wire
+		(pts
+			(xy 90.17 246.38) (xy 90.17 248.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "149bf4de-7b45-4bc1-96ad-70ed0403d781")
 	)
 	(wire
 		(pts
@@ -9607,6 +10745,26 @@
 	)
 	(wire
 		(pts
+			(xy 430.53 383.54) (xy 430.53 391.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1abaa8e3-ed98-43e6-aaa9-1976ace62858")
+	)
+	(wire
+		(pts
+			(xy 471.17 377.19) (xy 471.17 383.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c5f84ac-c968-4138-96be-d3ddd2ba47c5")
+	)
+	(wire
+		(pts
 			(xy 95.25 212.09) (xy 95.25 213.36)
 		)
 		(stroke
@@ -9617,7 +10775,7 @@
 	)
 	(wire
 		(pts
-			(xy 308.61 152.4) (xy 300.99 152.4)
+			(xy 308.61 152.4) (xy 304.8 152.4)
 		)
 		(stroke
 			(width 0)
@@ -9654,6 +10812,16 @@
 			(type default)
 		)
 		(uuid "22108741-fb4e-4c41-90f1-c7df4c5a5513")
+	)
+	(wire
+		(pts
+			(xy 90.17 243.84) (xy 90.17 246.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22aedcd9-919e-4092-9726-2ac4f687fa20")
 	)
 	(wire
 		(pts
@@ -9697,6 +10865,16 @@
 	)
 	(wire
 		(pts
+			(xy 267.97 171.45) (xy 275.59 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a796921-8400-47f3-b2db-a851049c9501")
+	)
+	(wire
+		(pts
 			(xy 288.29 154.94) (xy 288.29 156.21)
 		)
 		(stroke
@@ -9704,16 +10882,6 @@
 			(type default)
 		)
 		(uuid "2e0a7704-e6b9-40f5-949d-415b94966c6c")
-	)
-	(wire
-		(pts
-			(xy 191.77 43.18) (xy 191.77 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3044d240-f84d-4ae0-930c-99eb20a7ff00")
 	)
 	(wire
 		(pts
@@ -9737,6 +10905,16 @@
 	)
 	(wire
 		(pts
+			(xy 359.41 394.97) (xy 363.22 394.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36b6003f-daaa-47e1-9103-11aac4aeef0c")
+	)
+	(wire
+		(pts
 			(xy 237.49 43.18) (xy 232.41 43.18)
 		)
 		(stroke
@@ -9754,16 +10932,6 @@
 			(type default)
 		)
 		(uuid "3933d579-5305-4b84-90e8-a2d26768142d")
-	)
-	(wire
-		(pts
-			(xy 90.17 248.92) (xy 90.17 254)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3bfd0a2c-5cfd-448e-89cd-9a87a554d076")
 	)
 	(wire
 		(pts
@@ -9817,6 +10985,26 @@
 	)
 	(wire
 		(pts
+			(xy 403.86 394.97) (xy 403.86 402.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "437cba6e-35b1-4e1e-be28-07ec22200689")
+	)
+	(wire
+		(pts
+			(xy 481.33 289.56) (xy 481.33 297.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "447dc249-0d6f-488f-a170-d638e7e2dca2")
+	)
+	(wire
+		(pts
 			(xy 332.74 123.19) (xy 341.63 123.19)
 		)
 		(stroke
@@ -9827,13 +11015,13 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 238.76) (xy 90.17 241.3)
+			(xy 436.88 289.56) (xy 440.69 289.56)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "46f87d9b-c0ed-4acc-89a7-53b15983edc9")
+		(uuid "47548e0f-9b59-43fd-b76b-02f27dd54f8e")
 	)
 	(wire
 		(pts
@@ -9897,6 +11085,16 @@
 	)
 	(wire
 		(pts
+			(xy 501.65 308.61) (xy 501.65 314.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ff89ce6-6c81-4493-a7a8-1e9ba8b4b41d")
+	)
+	(wire
+		(pts
 			(xy 290.83 295.91) (xy 290.83 294.64)
 		)
 		(stroke
@@ -9947,6 +11145,26 @@
 	)
 	(wire
 		(pts
+			(xy 495.3 347.98) (xy 495.3 355.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e13cde6-b710-49f5-858e-8978f37b72e9")
+	)
+	(wire
+		(pts
+			(xy 191.77 43.18) (xy 191.77 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "620c60c6-2245-4008-8428-40a5903fc417")
+	)
+	(wire
+		(pts
 			(xy 368.3 123.19) (xy 377.19 123.19)
 		)
 		(stroke
@@ -9967,13 +11185,13 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 243.84) (xy 90.17 246.38)
+			(xy 153.67 231.14) (xy 153.67 229.87)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "66b0e958-add1-46cd-a7c9-e4f1bbacf0fb")
+		(uuid "652a8987-bab0-4710-a7a6-eb524d18cd35")
 	)
 	(wire
 		(pts
@@ -9984,6 +11202,46 @@
 			(type default)
 		)
 		(uuid "66df9240-3dee-46fa-8bf7-8f84147e11ac")
+	)
+	(wire
+		(pts
+			(xy 90.17 215.9) (xy 90.17 218.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6bbf421b-dc7d-4f17-b3e5-dc4f577d8257")
+	)
+	(wire
+		(pts
+			(xy 90.17 241.3) (xy 90.17 243.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6df7c65d-ddc1-4810-a6b4-8e08e56a3391")
+	)
+	(wire
+		(pts
+			(xy 90.17 248.92) (xy 90.17 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e02506d-4219-408d-aed1-5f8ea8595d95")
+	)
+	(wire
+		(pts
+			(xy 363.22 394.97) (xy 363.22 402.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ee40872-688c-46be-b09d-e727b15fa95f")
 	)
 	(wire
 		(pts
@@ -10117,13 +11375,13 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 214.63) (xy 194.31 214.63)
+			(xy 501.65 314.96) (xy 501.65 322.58)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "90ff50bf-5742-492f-a938-ecea4bbd4d68")
+		(uuid "91b443fd-c0fe-4e49-b78b-0ee6f5186762")
 	)
 	(wire
 		(pts
@@ -10144,16 +11402,6 @@
 			(type default)
 		)
 		(uuid "9aa1e531-0194-4c3e-a942-24d82251ff5b")
-	)
-	(wire
-		(pts
-			(xy 367.03 236.22) (xy 367.03 243.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9bd42472-c150-4e42-8c46-35b6d11d3dfd")
 	)
 	(wire
 		(pts
@@ -10187,7 +11435,7 @@
 	)
 	(wire
 		(pts
-			(xy 255.27 171.45) (xy 275.59 171.45)
+			(xy 255.27 171.45) (xy 267.97 171.45)
 		)
 		(stroke
 			(width 0)
@@ -10214,6 +11462,16 @@
 			(type default)
 		)
 		(uuid "a3d6e50d-f506-40f0-9b71-aaae5e0d253e")
+	)
+	(wire
+		(pts
+			(xy 495.3 341.63) (xy 495.3 347.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6a1916b-9fde-48f3-b18e-d37463f816c0")
 	)
 	(wire
 		(pts
@@ -10277,6 +11535,16 @@
 	)
 	(wire
 		(pts
+			(xy 454.66 347.98) (xy 454.66 355.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aca120d2-c645-4d9d-8fd9-1fd8be8d0cdb")
+	)
+	(wire
+		(pts
 			(xy 341.63 123.19) (xy 350.52 123.19)
 		)
 		(stroke
@@ -10327,6 +11595,16 @@
 	)
 	(wire
 		(pts
+			(xy 95.25 213.36) (xy 116.84 213.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b453729b-a7c8-47b8-9ef6-129069a76e47")
+	)
+	(wire
+		(pts
 			(xy 415.29 123.19) (xy 425.45 123.19)
 		)
 		(stroke
@@ -10334,6 +11612,16 @@
 			(type default)
 		)
 		(uuid "b48b16f6-dd01-4d91-a84e-5dbbb2924ff9")
+	)
+	(wire
+		(pts
+			(xy 363.22 54.61) (xy 360.68 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b59dde69-f59d-4a7c-be28-f031e01f7e4d")
 	)
 	(wire
 		(pts
@@ -10347,16 +11635,6 @@
 	)
 	(wire
 		(pts
-			(xy 367.03 243.84) (xy 367.03 251.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bae7809f-97b0-4dd2-b306-c23d82c05418")
-	)
-	(wire
-		(pts
 			(xy 298.45 52.07) (xy 308.61 52.07)
 		)
 		(stroke
@@ -10364,6 +11642,16 @@
 			(type default)
 		)
 		(uuid "bb2f378f-e6fa-4e19-87a4-b1579a6912f3")
+	)
+	(wire
+		(pts
+			(xy 454.66 368.3) (xy 455.93 368.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb676c4e-f6cc-4892-b7b0-d32b90e98d0f")
 	)
 	(wire
 		(pts
@@ -10407,23 +11695,23 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 241.3) (xy 90.17 243.84)
+			(xy 481.33 283.21) (xy 481.33 289.56)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c03533bb-0933-417b-963f-24e1e3196b2d")
+		(uuid "c24646a2-f3ae-4da4-bacb-a4274ce4b355")
 	)
 	(wire
 		(pts
-			(xy 191.77 50.8) (xy 191.77 59.69)
+			(xy 440.69 289.56) (xy 440.69 297.18)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c5a19a39-112b-4d48-826d-f5c5621f0375")
+		(uuid "c5b09f71-4ab1-4222-8fb0-1aecfe6b04c2")
 	)
 	(wire
 		(pts
@@ -10437,6 +11725,26 @@
 	)
 	(wire
 		(pts
+			(xy 426.72 383.54) (xy 430.53 383.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9adf620-fbad-4dc2-957c-ab7dccb6d804")
+	)
+	(wire
+		(pts
+			(xy 191.77 50.8) (xy 191.77 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca0ac96b-e731-45d8-8621-246698344026")
+	)
+	(wire
+		(pts
 			(xy 350.52 123.19) (xy 354.33 123.19)
 		)
 		(stroke
@@ -10447,13 +11755,13 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 246.38) (xy 90.17 248.92)
+			(xy 179.07 214.63) (xy 194.31 214.63)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ce607029-6b99-45bd-909b-7f9a4aacfed2")
+		(uuid "ceeebb6a-868d-4611-8934-24074d422dd9")
 	)
 	(wire
 		(pts
@@ -10547,16 +11855,6 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 213.36) (xy 90.17 215.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e1343415-35ed-4577-8cfe-edd232a8de53")
-	)
-	(wire
-		(pts
 			(xy 299.72 135.89) (xy 295.91 135.89)
 		)
 		(stroke
@@ -10567,13 +11865,13 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 213.36) (xy 116.84 213.36)
+			(xy 457.2 314.96) (xy 461.01 314.96)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e1b60733-6a76-4f82-bf22-ebe2588c64fd")
+		(uuid "e17bcad1-06c6-4fbc-8383-719fbbbe7cac")
 	)
 	(wire
 		(pts
@@ -10597,6 +11895,16 @@
 	)
 	(wire
 		(pts
+			(xy 90.17 238.76) (xy 90.17 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb972d39-5009-453e-898f-51d7de19f916")
+	)
+	(wire
+		(pts
 			(xy 420.37 240.03) (xy 427.99 240.03)
 		)
 		(stroke
@@ -10607,6 +11915,16 @@
 	)
 	(wire
 		(pts
+			(xy 304.8 152.4) (xy 300.99 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd9f15e8-194c-4a45-9510-4d8f1096d257")
+	)
+	(wire
+		(pts
 			(xy 407.67 236.22) (xy 407.67 240.03)
 		)
 		(stroke
@@ -10614,6 +11932,26 @@
 			(type default)
 		)
 		(uuid "fe202c24-8274-46ac-8839-3e38db6fcb13")
+	)
+	(wire
+		(pts
+			(xy 367.03 243.84) (xy 367.03 251.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe3999c7-fa9a-48b5-a501-1d1d7fe7d0d7")
+	)
+	(wire
+		(pts
+			(xy 471.17 383.54) (xy 471.17 391.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fea87b6f-bf65-495c-943d-cf06a5cf80fa")
 	)
 	(wire
 		(pts
@@ -10645,15 +11983,15 @@
 		)
 		(uuid "010571a6-ea75-4b9a-a276-b2d3f1c55ad1")
 	)
-	(label "DP2"
-		(at 247.65 210.82 180)
+	(label "DP1"
+		(at 247.65 214.63 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "09465525-5dd4-40f7-a23b-8b9be15be596")
+		(uuid "052cf8d5-9eb5-4565-b173-342145fcad17")
 	)
 	(label "QSPI_SCLK"
 		(at 267.97 223.52 180)
@@ -10685,6 +12023,16 @@
 		)
 		(uuid "0f24a556-e828-4d16-a417-096700202cb2")
 	)
+	(label "GPIO19"
+		(at 436.88 289.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0f444f64-cde8-4e32-88f5-75859c6f0a18")
+	)
 	(label "GPIO37_SPI0_DISP_CSN"
 		(at 318.77 281.94 0)
 		(effects
@@ -10695,7 +12043,7 @@
 		)
 		(uuid "10cd799d-0807-4394-b6d6-335ca6477a0b")
 	)
-	(label "GPIO40_SPI1_SD_MOSI"
+	(label "GPIO43_SPI1_SD_MOSI"
 		(at 267.97 276.86 180)
 		(effects
 			(font
@@ -10724,6 +12072,16 @@
 			(justify left bottom)
 		)
 		(uuid "12fc25a4-6cb7-4da8-a480-a216c4be9c0d")
+	)
+	(label "GPIO32"
+		(at 547.37 337.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "143351cd-b585-40fe-bc02-d8de95ab5cf7")
 	)
 	(label "GPIO29_GPS_RX"
 		(at 318.77 261.62 0)
@@ -10805,16 +12163,6 @@
 		)
 		(uuid "1eea8c32-c964-4004-a51f-8a38e9b733c1")
 	)
-	(label "GPIO40_SPI1_SD_CSN"
-		(at 210.82 358.14 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "2083cea4-f00f-423c-b462-72d6122c3479")
-	)
 	(label "SWD"
 		(at 53.34 354.33 0)
 		(effects
@@ -10844,16 +12192,6 @@
 			(justify left bottom)
 		)
 		(uuid "24944efe-8bd7-4cc4-b984-b1b3611cc401")
-	)
-	(label "GPIO26"
-		(at 393.7 288.29 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "24ef4dc8-f496-4800-b347-00b47af3fa61")
 	)
 	(label "GPIO10_CAM_D7"
 		(at 318.77 213.36 0)
@@ -10885,6 +12223,16 @@
 		)
 		(uuid "2c0ad98f-8d38-463d-bbb3-7ce1a07ad3a0")
 	)
+	(label "GPIO26"
+		(at 534.67 342.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2db71487-e078-4ed0-86a3-552f9a2d8b6b")
+	)
 	(label "GPIO7_CAM_D4"
 		(at 363.22 368.3 0)
 		(effects
@@ -10905,6 +12253,16 @@
 		)
 		(uuid "2e81e569-e93a-439c-9656-bda28a42f591")
 	)
+	(label "GPIO25"
+		(at 534.67 340.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3114247d-5e0f-4a10-a732-d1f0b31cb756")
+	)
 	(label "GPIO38_SPI0_DISP_SCK"
 		(at 318.77 284.48 0)
 		(effects
@@ -10915,15 +12273,15 @@
 		)
 		(uuid "32ab12a2-b0ea-42b1-8ce7-56dc9d3f6b89")
 	)
-	(label "GPIO29_GPS_TX"
-		(at 287.02 360.68 180)
+	(label "GPIO27"
+		(at 534.67 345.44 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "33e18d17-58ae-4a10-a6ee-9e27f8e003bb")
+		(uuid "36176d40-dc44-4a07-9c35-96252260a630")
 	)
 	(label "XIN"
 		(at 267.97 241.3 180)
@@ -10934,16 +12292,6 @@
 			(justify right bottom)
 		)
 		(uuid "375591f5-23be-416d-93dc-8b6b3ecb06df")
-	)
-	(label "XOUT"
-		(at 347.98 54.61 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "392a5c2c-96ad-4b92-9c2c-3bf5cb8165f1")
 	)
 	(label "GPIO16_CAM_SIOD"
 		(at 318.77 228.6 0)
@@ -11005,6 +12353,16 @@
 		)
 		(uuid "493c809b-3c5e-4dc6-951b-1214ef18cac3")
 	)
+	(label "GPIO24"
+		(at 534.67 337.82 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "49ed5bad-5c88-4922-bfad-8cfba65f924e")
+	)
 	(label "GPIO5_CAM_D2"
 		(at 318.77 200.66 0)
 		(effects
@@ -11055,16 +12413,6 @@
 		)
 		(uuid "4db59057-bef8-4066-9c47-4f2f6cc6a413")
 	)
-	(label "GPIO22"
-		(at 393.7 278.13 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5368d70e-da61-4411-9b2e-75d53b4a5d24")
-	)
 	(label "GPIO38_SPI0_DISP_SCK"
 		(at 151.13 372.11 180)
 		(effects
@@ -11114,6 +12462,16 @@
 			(justify right bottom)
 		)
 		(uuid "60ee036a-8ad5-4827-9975-a3de4c95bd0b")
+	)
+	(label "XOUT"
+		(at 363.22 54.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "63a0bd4f-b334-41fe-813b-54415a544f69")
 	)
 	(label "GPIO19"
 		(at 318.77 236.22 0)
@@ -11175,16 +12533,6 @@
 		)
 		(uuid "72793578-385f-4f0c-93e8-b069931b5ceb")
 	)
-	(label "GPIO19"
-		(at 393.7 270.51 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "74e0f0ad-2f4a-4e82-a01d-bdc370ab4478")
-	)
 	(label "DISP_LED"
 		(at 121.92 374.65 270)
 		(effects
@@ -11194,6 +12542,16 @@
 			(justify right bottom)
 		)
 		(uuid "74f3eaac-5e67-4844-bc55-7bca658c3b40")
+	)
+	(label "DN2"
+		(at 247.65 210.82 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "755b8752-3dc2-48a3-89f2-0e1c90dedc59")
 	)
 	(label "GPIO5_CAM_D2"
 		(at 363.22 365.76 0)
@@ -11225,7 +12583,7 @@
 		)
 		(uuid "8181ae79-dab6-4ee2-a7fd-bd1f178571e9")
 	)
-	(label "GPIO40_SPI1_SD_CSN"
+	(label "GPIO41_SPI1_SD_CSN"
 		(at 267.97 271.78 180)
 		(effects
 			(font
@@ -11234,6 +12592,16 @@
 			(justify right bottom)
 		)
 		(uuid "85b87cf5-b8aa-4a79-9f59-f761e25e349d")
+	)
+	(label "GPIO43_SPI1_SD_MOSI"
+		(at 210.82 360.68 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "86362c3e-a7a8-4e9b-8a82-bbcc3c6894f6")
 	)
 	(label "QSPI_SS"
 		(at 267.97 220.98 180)
@@ -11245,7 +12613,27 @@
 		)
 		(uuid "864636be-d76a-4894-9042-825c8ea12ff8")
 	)
-	(label "DP1"
+	(label "GPIO22"
+		(at 426.72 383.54 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8845588f-d1e8-41ea-a059-67a431bd8f32")
+	)
+	(label "GPIO44"
+		(at 547.37 342.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8db779f2-1c9f-4564-b447-36b871b4f4ea")
+	)
+	(label "DN1"
 		(at 247.65 204.47 180)
 		(effects
 			(font
@@ -11253,17 +12641,17 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "8a68a9bd-bc70-46a3-9e99-e814944b085d")
+		(uuid "8ed1b123-6d08-4c50-aadc-12033eb7096d")
 	)
-	(label "GPIO24"
-		(at 393.7 283.21 0)
+	(label "GPIO28_GPS_TX"
+		(at 287.02 360.68 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
-		(uuid "921f8210-6151-4301-ac00-aca8fe747b87")
+		(uuid "90c6a492-ba67-4bb9-a685-4687915aa6b7")
 	)
 	(label "GPIO6_CAM_D3"
 		(at 350.52 365.76 180)
@@ -11285,6 +12673,16 @@
 		)
 		(uuid "94ab26d1-a0e1-4239-9291-6addb6e3f83c")
 	)
+	(label "GPIO23"
+		(at 359.41 394.97 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "96407fe3-d946-47db-94e8-6290d7f618a7")
+	)
 	(label "QSPI_SS"
 		(at 427.99 236.22 90)
 		(effects
@@ -11304,16 +12702,6 @@
 			(justify left bottom)
 		)
 		(uuid "99a1b5fa-2b92-4852-a43a-66df0ef876c4")
-	)
-	(label "GPIO40_SPI1_SD_SCK"
-		(at 210.82 365.76 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "9c3c6336-2cfd-4644-8313-93d3020e78dc")
 	)
 	(label "GPIO16_CAM_SIOD"
 		(at 363.22 378.46 0)
@@ -11335,6 +12723,16 @@
 		)
 		(uuid "9d4d4190-8ff1-4dfd-8357-fb0abb64c1bd")
 	)
+	(label "GPIO45"
+		(at 547.37 345.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9eca0e68-c159-42a5-8170-f9bb59573d74")
+	)
 	(label "GPIO1_TX"
 		(at 318.77 190.5 0)
 		(effects
@@ -11344,6 +12742,16 @@
 			(justify left bottom)
 		)
 		(uuid "a02fc839-61bf-4c52-89c9-1fd0c92ab6f4")
+	)
+	(label "GPIO33"
+		(at 547.37 340.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a2163205-744d-4673-b7e5-37538eee44ca")
 	)
 	(label "GPIO14_CAM_XCLK"
 		(at 318.77 223.52 0)
@@ -11375,6 +12783,16 @@
 		)
 		(uuid "a53ed7be-96e2-4f95-97cb-636a2a52da96")
 	)
+	(label "GPIO46"
+		(at 547.37 347.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a6270a87-3557-4bf8-9944-d650a749c0d4")
+	)
 	(label "SWD"
 		(at 267.97 261.62 180)
 		(effects
@@ -11384,16 +12802,6 @@
 			(justify right bottom)
 		)
 		(uuid "a6dc71bf-9a62-4e37-b655-84e6932fe982")
-	)
-	(label "DN2"
-		(at 247.65 219.71 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "a945ec12-2b6d-4c8d-94b1-8663541465bb")
 	)
 	(label "GPIO35_DISP_RESET"
 		(at 318.77 276.86 0)
@@ -11425,6 +12833,16 @@
 		)
 		(uuid "acd69a75-df7a-422e-b9fa-89236017fb5d")
 	)
+	(label "GPIO47"
+		(at 547.37 350.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "adbb9cef-2c90-4f16-bdc7-8919b52bf392")
+	)
 	(label "DN2"
 		(at 90.17 228.6 0)
 		(effects
@@ -11454,16 +12872,6 @@
 			(justify left bottom)
 		)
 		(uuid "b5249284-fa64-4cd4-87a1-4f390af5e773")
-	)
-	(label "DN1"
-		(at 247.65 214.63 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b54aa771-6052-4ff1-a391-b057b6ea2afc")
 	)
 	(label "QSPI_SD0"
 		(at 496.57 243.84 0)
@@ -11504,16 +12912,6 @@
 			(justify left bottom)
 		)
 		(uuid "b8589886-1034-496b-abc7-cc5ac34f161d")
-	)
-	(label "GPIO20"
-		(at 393.7 273.05 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "bc1615e2-71fe-4499-aa48-385157c90dd4")
 	)
 	(label "QSPI_SD2"
 		(at 445.77 241.3 180)
@@ -11565,7 +12963,7 @@
 		)
 		(uuid "c7ddb6da-b60c-49dc-a991-fc169796deee")
 	)
-	(label "GPIO29_GPS_TX"
+	(label "GPIO28_GPS_TX"
 		(at 318.77 259.08 0)
 		(effects
 			(font
@@ -11615,6 +13013,16 @@
 		)
 		(uuid "cbb803ef-3bbc-445b-a05b-cdd6c5d551fd")
 	)
+	(label "GPIO21"
+		(at 450.85 347.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "cc805a1b-ad53-43cf-8177-edd817b4d58b")
+	)
 	(label "DP1"
 		(at 49.53 223.52 180)
 		(effects
@@ -11625,7 +13033,7 @@
 		)
 		(uuid "cdde577d-cb88-4d42-b149-67798c300d1d")
 	)
-	(label "GPIO40_SPI1_SD_SCK"
+	(label "GPIO42_SPI1_SD_SCK"
 		(at 267.97 274.32 180)
 		(effects
 			(font
@@ -11655,16 +13063,6 @@
 		)
 		(uuid "d77601c8-2065-4d5b-8680-e9fea5e272d6")
 	)
-	(label "GPIO40_SPI1_SD_MOSI"
-		(at 210.82 360.68 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "d7c50298-c159-48c8-a10f-aea2f1e827eb")
-	)
 	(label "GPIO36_SPI0_DISP_MISO"
 		(at 151.13 377.19 180)
 		(effects
@@ -11684,16 +13082,6 @@
 			(justify left bottom)
 		)
 		(uuid "daa29f63-c510-4e23-bcf7-cb12c0134de2")
-	)
-	(label "GPIO27"
-		(at 393.7 290.83 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "db2e9e58-1008-41ed-8098-54add5ad0d1b")
 	)
 	(label "QSPI_SD3"
 		(at 496.57 238.76 0)
@@ -11725,15 +13113,15 @@
 		)
 		(uuid "dd754c38-6496-4abb-a31e-24a7d1cc28c8")
 	)
-	(label "GPIO23"
-		(at 393.7 280.67 0)
+	(label "GPIO30"
+		(at 534.67 347.98 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
-		(uuid "e04fcb27-a242-45f2-8775-bacc7333d9c6")
+		(uuid "dfe7ce82-cf7b-4048-96d2-af1b0afd7955")
 	)
 	(label "GPIO15_CAM_PWRDN"
 		(at 363.22 360.68 0)
@@ -11745,15 +13133,45 @@
 		)
 		(uuid "e151a8aa-c876-44cf-afad-303366d8b9f6")
 	)
-	(label "GPIO21"
-		(at 393.7 275.59 0)
+	(label "DP2"
+		(at 247.65 219.71 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
-		(uuid "e2904b10-120a-4d9d-a7f5-3ae8c975cf1d")
+		(uuid "e527b628-279c-4009-b8a3-9c5a8fb65a45")
+	)
+	(label "GPIO41_SPI1_SD_CSN"
+		(at 210.82 358.14 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "eb6ded02-898b-4b89-9670-2920166c254e")
+	)
+	(label "GPIO31"
+		(at 534.67 350.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ee15dbf8-c560-4d96-87ea-de1d6951d508")
+	)
+	(label "GPIO42_SPI1_SD_SCK"
+		(at 210.82 365.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f081aba4-9dbb-42fe-869b-1c9b701331a7")
 	)
 	(label "GPIO37_SPI0_DISP_CSN"
 		(at 151.13 361.95 180)
@@ -11775,6 +13193,16 @@
 		)
 		(uuid "f681ac5c-439c-45fc-a7dc-3c941c6c8ac6")
 	)
+	(label "GPIO20"
+		(at 457.2 314.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f693a792-003d-49b8-9aaf-905c2d5584fa")
+	)
 	(label "GPIO23"
 		(at 318.77 246.38 0)
 		(effects
@@ -11794,16 +13222,6 @@
 			(justify right bottom)
 		)
 		(uuid "f961588c-4291-4d13-a587-fcb9a29887b7")
-	)
-	(label "GPIO25"
-		(at 393.7 285.75 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "fecc86cf-3a00-4a4c-94f2-6b6ab81d42c0")
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x07_Pin")
@@ -11979,6 +13397,84 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 461.01 335.28 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "048a1225-572a-40a4-b2e7-810a3c88e077")
+		(property "Reference" "#PWR062"
+			(at 461.01 341.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 461.01 340.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 461.01 335.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 461.01 335.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 461.01 335.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "874d05c7-6d3f-4611-878e-689870ba27cd")
+		)
+		(instances
+			(project "DigiPiCam"
+				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
+					(reference "#PWR062")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 38.1 299.72 270)
 		(unit 1)
 		(body_style 1)
@@ -12051,6 +13547,85 @@
 			(project "DigiPiCam"
 				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
 					(reference "#PWR059")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 514.35 308.61 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "069b61ba-a80d-4751-9e91-c929e0484018")
+		(property "Reference" "#PWR063"
+			(at 510.54 308.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 518.16 308.6099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 514.35 308.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 514.35 308.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 514.35 308.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "09903330-acef-4bfc-b328-1e64c06d1fc5")
+		)
+		(instances
+			(project "DigiPiCam"
+				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
+					(reference "#PWR063")
 					(unit 1)
 				)
 			)
@@ -12383,6 +13958,325 @@
 		)
 	)
 	(symbol
+		(lib_id "PiDigiCam:USB_C_Port")
+		(at 69.85 226.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0be90ea1-b6e1-435b-8506-a10b10da5ea9")
+		(property "Reference" "J1"
+			(at 69.85 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "USB_C_Port"
+			(at 69.85 210.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PiDigiCamFoot:USB_C_Port"
+			(at 69.85 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/USB4105-GF-A-120_GCT.pdf"
+			(at 69.85 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "USB-C (USB TYPE-C) USB 2.0 Receptacle Connector 24 (16+8 Dummy) Position Surface Mount, Right Angle; Through Hole"
+			(at 69.85 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/USB4105-GF-A-120_GCT.pdf"
+			(at 69.85 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "GCT"
+			(at 69.85 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "3.31mm"
+			(at 69.85 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "USB4105-GF-A-120"
+			(at 69.85 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "B3"
+			(at 69.85 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/USB4105-GF-A-120/Global+Connector+Technology/view-part/"
+			(at 69.85 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 69.85 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "URL" "https://www.digikey.com/en/products/detail/gct/USB4105-GF-A-120/14559037"
+			(at 69.85 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "SH1"
+			(uuid "0c2c4708-d929-4249-8ae9-f6c4a7dea7d9")
+		)
+		(pin "A7"
+			(uuid "de5cdcd7-31bf-43c1-8bbd-6fc5c3767139")
+		)
+		(pin "A5"
+			(uuid "0f042cd2-3a34-4aed-b47f-0bb47d13a719")
+		)
+		(pin "SH2"
+			(uuid "63fc2e6b-3e9a-49a1-a459-c817c444c47e")
+		)
+		(pin "A6"
+			(uuid "1551b722-722c-48c6-a0be-8c33202c80d5")
+		)
+		(pin "A8"
+			(uuid "2ec2ed6e-848a-4d28-944f-db30ba66d480")
+		)
+		(pin "B5"
+			(uuid "e09ebc4e-a826-4cd4-9e03-e35c38e340ad")
+		)
+		(pin "B8"
+			(uuid "cea23182-3ce1-4bcf-9d9f-4b59cef92f92")
+		)
+		(pin "B1_A12"
+			(uuid "3dcc61b8-ee3b-465a-bbe9-b53988353185")
+		)
+		(pin "A4_B9"
+			(uuid "0dc385b4-d02e-4501-b6f9-c675e4b30cfc")
+		)
+		(pin "B6"
+			(uuid "0539d1ce-e0f5-4f4a-8ddb-8e535facea87")
+		)
+		(pin "B4_A9"
+			(uuid "7de11143-0140-4d1f-b867-3436868ec062")
+		)
+		(pin "A1_B12"
+			(uuid "38b2eecf-e73a-4484-8548-36774b66a42d")
+		)
+		(pin "SH3"
+			(uuid "f0ec1774-9e60-4398-8529-0d65bdb66935")
+		)
+		(pin "B7"
+			(uuid "39b2b8d8-44f2-4fd9-85c4-872f1a16dc1f")
+		)
+		(pin "SH4"
+			(uuid "00ad5650-6c19-4937-a7a1-f75a916beff8")
+		)
+		(instances
+			(project "DigiPiCam"
+				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PiDigiCam:TH_button")
+		(at 461.01 314.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0e01bc3d-9176-4d2a-9ac4-0ce62b9e3218")
+		(property "Reference" "SW4"
+			(at 481.33 304.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "TH_button"
+			(at 481.33 307.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "PiDigiCamFoot:TH_button"
+			(at 461.01 314.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "1825910-6"
+			(at 461.01 314.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 461.01 314.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "URL" "https://www.digikey.com/en/products/detail/te-connectivity-alcoswitch-switches/1825910-6/1632536"
+			(at 461.01 314.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "694b51c6-2108-4a3f-a4eb-5ed950800cc0")
+		)
+		(pin "3"
+			(uuid "211b64af-4492-468e-a8b2-cd9069caa02c")
+		)
+		(pin "4"
+			(uuid "f81dd8fd-7056-4103-88ca-ad8e321348ee")
+		)
+		(pin "1"
+			(uuid "4986a77d-0eba-4661-b9e1-3acd1365d76b")
+		)
+		(instances
+			(project "DigiPiCam"
+				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
+					(reference "SW4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 288.29 163.83 0)
 		(unit 1)
@@ -12609,6 +14503,177 @@
 			(project "DigiPiCam"
 				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
 					(reference "#PWR041")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 440.69 309.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1aa0ed92-c132-45bc-809a-fd5ef10affba")
+		(property "Reference" "#PWR060"
+			(at 440.69 316.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 440.69 314.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 440.69 309.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 440.69 309.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 440.69 309.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "85dfc364-0873-4615-bd2a-a6d0d224a390")
+		)
+		(instances
+			(project "DigiPiCam"
+				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
+					(reference "#PWR060")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PiDigiCam:R1k_0603")
+		(at 481.33 283.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1cd39e7f-da80-40c2-a690-322ccfc23974")
+		(property "Reference" "R10"
+			(at 487.68 276.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "R1k_0603"
+			(at 487.68 279.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "PiDigiCamFoot:R_0603"
+			(at 481.33 283.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "CRCW06031K00FKEA"
+			(at 481.33 283.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 481.33 283.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "URL" "https://www.digikey.com/en/products/detail/vishay-dale/CRCW06031K00FKEA/1174668"
+			(at 481.33 283.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2a802ce8-363a-4b8e-a0ab-b43a1418e19f")
+		)
+		(pin "2"
+			(uuid "93eabed2-e2fb-4581-bd05-49058ce27664")
+		)
+		(instances
+			(project "DigiPiCam"
+				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -12958,105 +15023,6 @@
 		)
 	)
 	(symbol
-		(lib_id "PiDigiCam:TH_button")
-		(at 367.03 236.22 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "220c2ec0-c42a-413a-ab4d-d7052c730b80")
-		(property "Reference" "SW2"
-			(at 387.35 226.06 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Value" "TH_button"
-			(at 387.35 228.6 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Footprint" "PiDigiCamFoot:TH_button"
-			(at 367.03 236.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "1825910-6"
-			(at 367.03 236.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 367.03 236.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "URL" "https://www.digikey.com/en/products/detail/te-connectivity-alcoswitch-switches/1825910-6/1632536"
-			(at 367.03 236.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "02102fbf-d981-4d0a-aa98-c1ae4edac861")
-		)
-		(pin "4"
-			(uuid "1f1ba212-b03d-4c60-ac75-5da34d5b5022")
-		)
-		(pin "3"
-			(uuid "69008315-d3fc-49ba-868b-c59053746fbd")
-		)
-		(pin "2"
-			(uuid "e2dbeeee-86ac-4807-b346-5a87e3e1d55f")
-		)
-		(instances
-			(project "DigiPiCam"
-				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
-					(reference "SW2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 308.61 161.29 0)
 		(unit 1)
@@ -13360,6 +15326,105 @@
 			(project "DigiPiCam"
 				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
 					(reference "#PWR017")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PiDigiCam:3V3LDO")
+		(at 153.67 213.36 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2fb1992a-3bf2-40df-bc60-c215805ecae2")
+		(property "Reference" "U2"
+			(at 154.305 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "3V3LDO"
+			(at 154.305 200.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "PiDigiCamFoot:3V3LDO"
+			(at 151.13 259.334 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "NCP1117ST33T3G"
+			(at 151.13 259.334 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 153.67 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "URL" "https://www.digikey.com/en/products/detail/onsemi/NCP1117ST33T3G/1749063"
+			(at 154.94 191.008 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0e2af266-64f4-4461-b5dc-c8eac8a93781")
+		)
+		(pin "2"
+			(uuid "fbec71cd-80ef-485f-8eaf-d7262ada9dfa")
+		)
+		(pin "4"
+			(uuid "e0a8203e-70e9-49dc-9d15-d682e6b8e159")
+		)
+		(pin "3"
+			(uuid "36b6a2c0-90ad-4cfd-9537-9262556e97c8")
+		)
+		(instances
+			(project "DigiPiCam"
+				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -13791,6 +15856,195 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector_Generic:Conn_02x06_Counter_Clockwise")
+		(at 539.75 342.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "391ac825-0f85-4aac-a0c5-671f8b886163")
+		(property "Reference" "J8"
+			(at 541.02 331.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_02x06_Counter_Clockwise"
+			(at 541.02 334.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_2x06_P2.54mm_Vertical"
+			(at 539.75 342.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 539.75 342.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, double row, 02x06, counter clockwise pin numbering scheme (similar to DIP package numbering), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 539.75 342.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "11"
+			(uuid "257a49c0-f862-4fde-8cd5-c5dd8a794d56")
+		)
+		(pin "10"
+			(uuid "90578cd8-83c4-4bbb-be00-5b9f2ae9d927")
+		)
+		(pin "8"
+			(uuid "ad151eaa-d3f0-40e1-aec9-57c0932a78e7")
+		)
+		(pin "1"
+			(uuid "5182d8cf-421a-4411-b05b-5eaddee19d83")
+		)
+		(pin "5"
+			(uuid "802791aa-3cf2-417e-a19f-a9832112977f")
+		)
+		(pin "2"
+			(uuid "6b1a723b-a428-4ff3-b68c-79af1c1899cd")
+		)
+		(pin "4"
+			(uuid "ee17c38f-15a3-43a1-9f12-af268d32fe47")
+		)
+		(pin "6"
+			(uuid "dfdc7740-f898-4fa4-951f-0ef732527785")
+		)
+		(pin "12"
+			(uuid "af4b1a2a-2a15-4497-bfd4-5130e8ba16a5")
+		)
+		(pin "7"
+			(uuid "8460f0ed-0184-415b-af3c-346172caf958")
+		)
+		(pin "3"
+			(uuid "c9edec4e-4f34-4a31-ba1b-76ee592376fd")
+		)
+		(pin "9"
+			(uuid "4bf8fba3-c3a7-4f13-a226-98df73567894")
+		)
+		(instances
+			(project "DigiPiCam"
+				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
+					(reference "J8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 416.56 388.62 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3b7704cf-559e-45a2-b764-d64d41021b05")
+		(property "Reference" "#PWR069"
+			(at 412.75 388.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 420.37 388.6199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 416.56 388.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 416.56 388.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 416.56 388.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b462b398-d4e7-44ca-8f7e-03100d096b6a")
+		)
+		(instances
+			(project "DigiPiCam"
+				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
+					(reference "#PWR069")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V3")
 		(at 269.24 355.6 90)
 		(unit 1)
@@ -13955,6 +16209,85 @@
 			(project "DigiPiCam"
 				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
 					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 494.03 283.21 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4aed8623-3330-4180-b08f-ba04ea2e7160")
+		(property "Reference" "#PWR061"
+			(at 490.22 283.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 497.84 283.2099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 494.03 283.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 494.03 283.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 494.03 283.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a579167d-fac0-49c9-b65a-5ca07130e9a7")
+		)
+		(instances
+			(project "DigiPiCam"
+				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
+					(reference "#PWR061")
 					(unit 1)
 				)
 			)
@@ -14291,6 +16624,198 @@
 		)
 	)
 	(symbol
+		(lib_id "PiDigiCam:R1k_0603")
+		(at 471.17 377.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "54f7f89a-d6e1-4786-b9ab-f616eda88a48")
+		(property "Reference" "R16"
+			(at 477.52 370.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "R1k_0603"
+			(at 477.52 373.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "PiDigiCamFoot:R_0603"
+			(at 471.17 377.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "CRCW06031K00FKEA"
+			(at 471.17 377.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 471.17 377.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "URL" "https://www.digikey.com/en/products/detail/vishay-dale/CRCW06031K00FKEA/1174668"
+			(at 471.17 377.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b3b8b585-0d87-49ea-af5f-aa95b21009cb")
+		)
+		(pin "2"
+			(uuid "ac78ca08-1a8e-4a2a-8bff-b5b373e38f1e")
+		)
+		(instances
+			(project "DigiPiCam"
+				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
+					(reference "R16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PiDigiCam:TH_button")
+		(at 440.69 289.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "56c1f6f6-7089-4379-a56d-8a94c51fd4c4")
+		(property "Reference" "SW3"
+			(at 461.01 279.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "TH_button"
+			(at 461.01 281.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "PiDigiCamFoot:TH_button"
+			(at 440.69 289.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "1825910-6"
+			(at 440.69 289.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 440.69 289.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "URL" "https://www.digikey.com/en/products/detail/te-connectivity-alcoswitch-switches/1825910-6/1632536"
+			(at 440.69 289.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b2decddf-8ad1-41d1-aea7-63a24a0106a8")
+		)
+		(pin "3"
+			(uuid "e2cc1d5e-6bca-4a9c-b7c1-56f38b603d37")
+		)
+		(pin "4"
+			(uuid "c229067e-3be7-48d0-9171-693238bbcf20")
+		)
+		(pin "1"
+			(uuid "bbbd2756-4c79-40eb-a0f3-dd7a5ba49f69")
+		)
+		(instances
+			(project "DigiPiCam"
+				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
+					(reference "SW3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:Conn_01x09_Socket")
 		(at 156.21 367.03 0)
 		(unit 1)
@@ -14388,101 +16913,6 @@
 			(project "DigiPiCam"
 				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
 					(reference "J3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "PiDigiCam:C15p_0603")
-		(at 341.63 49.53 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5eb5ec58-6798-4dfc-9382-ce17cb38d159")
-		(property "Reference" "C19"
-			(at 345.44 44.4499 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "C15p_0603"
-			(at 345.44 46.9899 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "PiDigiCamFoot:C_0603"
-			(at 341.63 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "GRM188R61E475KE11D"
-			(at 341.63 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 341.63 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "URL" "https://www.digikey.com/en/products/detail/murata-electronics/GRM188R61E475KE11D/3900465"
-			(at 341.63 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "c243acd7-5622-46af-ba81-d304799a7e28")
-		)
-		(pin "1"
-			(uuid "410331ac-aec7-4351-8073-51a45511d2b1")
-		)
-		(instances
-			(project "DigiPiCam"
-				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
-					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -14723,6 +17153,105 @@
 		)
 	)
 	(symbol
+		(lib_id "PiDigiCam:TH_button")
+		(at 454.66 347.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "654ffa3e-6106-4a9b-89ee-14b2cd7c14dc")
+		(property "Reference" "SW5"
+			(at 474.98 337.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "TH_button"
+			(at 474.98 340.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "PiDigiCamFoot:TH_button"
+			(at 454.66 347.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "1825910-6"
+			(at 454.66 347.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 454.66 347.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "URL" "https://www.digikey.com/en/products/detail/te-connectivity-alcoswitch-switches/1825910-6/1632536"
+			(at 454.66 347.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "cb5fb8b9-be67-4b28-9a4c-2abbfd92365a")
+		)
+		(pin "3"
+			(uuid "7aa2ee77-b764-4374-85f1-a0f4bd33c36c")
+		)
+		(pin "4"
+			(uuid "4b6af0ed-5ac0-44eb-8692-1a5a6a07a283")
+		)
+		(pin "1"
+			(uuid "742f32bf-e4de-444d-ae21-825f27a9c359")
+		)
+		(instances
+			(project "DigiPiCam"
+				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
+					(reference "SW5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V3")
 		(at 59.69 344.17 270)
 		(unit 1)
@@ -14890,6 +17419,100 @@
 			(project "DigiPiCam"
 				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
 					(reference "C8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PiDigiCam:C15p_0603")
+		(at 341.63 49.53 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6923ffc5-e99c-4b9e-a86a-fd7271f87823")
+		(property "Reference" "C19"
+			(at 344.17 36.576 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "C15p_0603"
+			(at 344.17 39.116 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "PiDigiCamFoot:C_0603"
+			(at 341.63 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "GRM1555C1H150JA01D"
+			(at 341.63 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 341.63 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "URL" "https://www.digikey.com/en/products/detail/murata-electronics/GRM1555C1H150JA01D/2791374"
+			(at 341.63 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "61a3f2c4-4de4-4925-9751-7f9138ae68b3")
+		)
+		(pin "2"
+			(uuid "0e963d98-e35e-4673-9dbf-679d71bb7293")
+		)
+		(instances
+			(project "DigiPiCam"
+				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
+					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -15130,6 +17753,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 430.53 403.86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7406410a-22c9-49e9-8aa2-f0ad06da5417")
+		(property "Reference" "#PWR066"
+			(at 430.53 410.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 430.53 408.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 430.53 403.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 430.53 403.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 430.53 403.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "83387663-d0e6-41d6-b1c5-74fad0307088")
+		)
+		(instances
+			(project "DigiPiCam"
+				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
+					(reference "#PWR066")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+1V1")
 		(at 308.61 151.13 0)
 		(unit 1)
@@ -15302,6 +18003,105 @@
 		)
 	)
 	(symbol
+		(lib_id "PiDigiCam:TH_button")
+		(at 430.53 383.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "79c8fbe4-c84a-4ce8-aa4e-ee117b67ad8b")
+		(property "Reference" "SW6"
+			(at 450.85 373.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "TH_button"
+			(at 450.85 375.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "PiDigiCamFoot:TH_button"
+			(at 430.53 383.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "1825910-6"
+			(at 430.53 383.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 430.53 383.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "URL" "https://www.digikey.com/en/products/detail/te-connectivity-alcoswitch-switches/1825910-6/1632536"
+			(at 430.53 383.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "c0ca280f-d4f5-41f5-b1b2-322e45f3a339")
+		)
+		(pin "3"
+			(uuid "e76cbda0-e221-4426-9e95-c14bec82bb19")
+		)
+		(pin "4"
+			(uuid "bdc38501-a2fa-465c-8f4c-3b704d2df652")
+		)
+		(pin "1"
+			(uuid "9224c5ef-2cbe-4c56-87bc-b876280335f3")
+		)
+		(instances
+			(project "DigiPiCam"
+				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
+					(reference "SW6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+1V1")
 		(at 415.29 123.19 0)
 		(unit 1)
@@ -15380,8 +18180,8 @@
 		)
 	)
 	(symbol
-		(lib_id "PiDigiCam:3V3LDO")
-		(at 153.67 213.36 0)
+		(lib_id "power:GND")
+		(at 363.22 415.29 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15390,53 +18190,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "7beaaec0-858c-4cab-b1c0-74b5b60a8023")
-		(property "Reference" "U2"
-			(at 154.305 198.12 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Value" "3V3LDO"
-			(at 154.305 200.66 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Footprint" "PiDigiCamFoot:3V3LDO"
-			(at 151.13 259.334 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "NCP1117ST33T3G"
-			(at 151.13 259.334 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 153.67 213.36 0)
+		(uuid "82c71e52-8c4e-489e-9ebc-0de632e1a98a")
+		(property "Reference" "#PWR068"
+			(at 363.22 421.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15446,8 +18202,18 @@
 				)
 			)
 		)
-		(property "URL" "https://www.digikey.com/en/products/detail/onsemi/NCP1117ST33T3G/1749063"
-			(at 154.94 191.008 0)
+		(property "Value" "GND"
+			(at 363.22 420.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 363.22 415.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15457,22 +18223,35 @@
 				)
 			)
 		)
-		(pin "4"
-			(uuid "dffff145-81ec-457c-aefb-266f0eb4bfc1")
+		(property "Datasheet" ""
+			(at 363.22 415.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
-		(pin "2"
-			(uuid "21bcae2a-1b92-4da5-9ef5-d3ec381e83a3")
-		)
-		(pin "3"
-			(uuid "640b12b9-c79f-49f3-946f-22bd69524521")
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 363.22 415.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
-			(uuid "e3f1be0a-ff51-4c94-bff2-a5edf41cd5b2")
+			(uuid "b99a1b47-e09a-4655-996e-ab66accb61e9")
 		)
 		(instances
 			(project "DigiPiCam"
 				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
-					(reference "U2")
+					(reference "#PWR068")
 					(unit 1)
 				)
 			)
@@ -15806,6 +18585,101 @@
 		)
 	)
 	(symbol
+		(lib_id "PiDigiCam:R1k_0603")
+		(at 363.22 402.59 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8bdef192-452f-492b-acf7-dce85f6ca9a7")
+		(property "Reference" "R17"
+			(at 365.76 407.6699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "R1k_0603"
+			(at 365.76 410.2099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "PiDigiCamFoot:R_0603"
+			(at 363.22 402.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "CRCW06031K00FKEA"
+			(at 363.22 402.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 363.22 402.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "URL" "https://www.digikey.com/en/products/detail/vishay-dale/CRCW06031K00FKEA/1174668"
+			(at 363.22 402.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7c1a42eb-645f-4e36-a1ae-f0229adbe887")
+		)
+		(pin "2"
+			(uuid "eb087ae7-d0d4-48d4-8ae9-611abfd204a9")
+		)
+		(instances
+			(project "DigiPiCam"
+				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
+					(reference "R17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector_Generic:Conn_02x09_Odd_Even")
 		(at 355.6 370.84 0)
 		(unit 1)
@@ -15934,6 +18808,101 @@
 		)
 	)
 	(symbol
+		(lib_id "PiDigiCam:R1k_0603")
+		(at 454.66 355.6 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8e5f3e72-147d-4cf2-9497-0bf8d3dccad0")
+		(property "Reference" "R13"
+			(at 457.2 360.6799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "R1k_0603"
+			(at 457.2 363.2199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "PiDigiCamFoot:R_0603"
+			(at 454.66 355.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "CRCW06031K00FKEA"
+			(at 454.66 355.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 454.66 355.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "URL" "https://www.digikey.com/en/products/detail/vishay-dale/CRCW06031K00FKEA/1174668"
+			(at 454.66 355.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8418656c-62a9-4400-91e9-fdc0a5e5200a")
+		)
+		(pin "2"
+			(uuid "a7602ed2-2d76-42cf-96b9-3141fa0482b2")
+		)
+		(instances
+			(project "DigiPiCam"
+				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
+					(reference "R13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "PiDigiCam:C4.7u_0603")
 		(at 308.61 153.67 270)
 		(unit 1)
@@ -16028,105 +18997,6 @@
 		)
 	)
 	(symbol
-		(lib_id "PiDigiCam:12Mhz_Crystal")
-		(at 308.61 52.07 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "92e8682b-2800-40e2-9913-dd6fbf5c736b")
-		(property "Reference" "X1"
-			(at 321.31 44.45 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Value" "12Mhz_Crystal"
-			(at 321.31 46.99 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Footprint" "PiDigiCamFoot:ABM8-272-T3_ABR"
-			(at 308.61 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "ABM8-272-T3"
-			(at 308.61 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 308.61 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "URL" "https://www.digikey.com/en/products/detail/abracon-llc/ABM8-272-T3/22472366"
-			(at 308.61 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "4"
-			(uuid "b9647e30-ad55-4538-9db1-a726b6a74dc9")
-		)
-		(pin "1"
-			(uuid "450474cf-49ae-4215-bdd2-7484fc2744c5")
-		)
-		(pin "3"
-			(uuid "aaefddc4-7abb-4976-bfbb-f8bca6f4e60b")
-		)
-		(pin "2"
-			(uuid "c5cae506-dcac-4945-a963-7d0a1b50e1c6")
-		)
-		(instances
-			(project "DigiPiCam"
-				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
-					(reference "X1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "PiDigiCam:R27_0603")
 		(at 250.19 217.17 0)
 		(unit 1)
@@ -16214,6 +19084,83 @@
 			(project "DigiPiCam"
 				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
 					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 304.8 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "96153ccb-4e28-418a-9dfd-0f43be3415ea")
+		(property "Reference" "#FLG01"
+			(at 304.8 150.495 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 302.006 152.654 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 304.8 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 304.8 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 304.8 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b72ce194-68f8-40fe-b48e-0986c7b55980")
+		)
+		(instances
+			(project "DigiPiCam"
+				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
+					(reference "#FLG01")
 					(unit 1)
 				)
 			)
@@ -16376,6 +19323,99 @@
 		)
 	)
 	(symbol
+		(lib_id "PiDigiCam:R1k_0603")
+		(at 501.65 308.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "990c433f-e88f-4730-a0ba-3245323d4e6b")
+		(property "Reference" "R12"
+			(at 508 302.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "R1k_0603"
+			(at 508 304.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "PiDigiCamFoot:R_0603"
+			(at 501.65 308.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "CRCW06031K00FKEA"
+			(at 501.65 308.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 501.65 308.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "URL" "https://www.digikey.com/en/products/detail/vishay-dale/CRCW06031K00FKEA/1174668"
+			(at 501.65 308.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d68dc099-fd3f-438c-86fd-48144cb84529")
+		)
+		(pin "2"
+			(uuid "1832f3d0-4bd6-465a-93e1-8963c05ac285")
+		)
+		(instances
+			(project "DigiPiCam"
+				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
+					(reference "R12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 275.59 165.1 0)
 		(unit 1)
@@ -16447,6 +19487,101 @@
 			(project "DigiPiCam"
 				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
 					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PiDigiCam:R1k_0603")
+		(at 461.01 322.58 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "99d1c430-69af-4482-bd49-c9d76d59145a")
+		(property "Reference" "R11"
+			(at 463.55 327.6599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "R1k_0603"
+			(at 463.55 330.1999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "PiDigiCamFoot:R_0603"
+			(at 461.01 322.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "CRCW06031K00FKEA"
+			(at 461.01 322.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 461.01 322.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "URL" "https://www.digikey.com/en/products/detail/vishay-dale/CRCW06031K00FKEA/1174668"
+			(at 461.01 322.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8748c4f0-bebf-4109-adf8-ce498daed60e")
+		)
+		(pin "2"
+			(uuid "74641589-0f2b-4692-92ae-46e45596e478")
+		)
+		(instances
+			(project "DigiPiCam"
+				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -16815,6 +19950,184 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3V3")
+		(at 483.87 377.19 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a5b0b39b-c3d3-4dfd-9fd5-f76afe098731")
+		(property "Reference" "#PWR067"
+			(at 480.06 377.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 487.68 377.1899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 483.87 377.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 483.87 377.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 483.87 377.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e110af31-838e-4b30-9b08-a6a82006dfd4")
+		)
+		(instances
+			(project "DigiPiCam"
+				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
+					(reference "#PWR067")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PiDigiCam:12Mhz_Crystal")
+		(at 308.61 52.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a8b681cf-3669-41bb-8577-e89cebfc0838")
+		(property "Reference" "X1"
+			(at 321.31 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "12Mhz_Crystal"
+			(at 321.31 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "PiDigiCamFoot:ABM8-272-T3_ABR"
+			(at 308.61 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "ABM8-272-T3"
+			(at 308.61 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 308.61 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "URL" "https://www.digikey.com/en/products/detail/abracon-llc/ABM8-272-T3/22472366"
+			(at 308.61 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "dc1c5c53-ca26-4c54-a3e6-b5ea830f4a17")
+		)
+		(pin "3"
+			(uuid "e431c2fa-89d3-44a9-94e6-ef3939afcb95")
+		)
+		(pin "4"
+			(uuid "042797da-c707-4fbd-a49a-d9c18a1dc8b7")
+		)
+		(pin "1"
+			(uuid "f24286c5-1b2e-4efe-b809-484f93f7e94e")
+		)
+		(instances
+			(project "DigiPiCam"
+				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
+					(reference "X1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 294.64 297.18 0)
 		(unit 1)
@@ -16886,105 +20199,6 @@
 			(project "DigiPiCam"
 				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
 					(reference "#PWR028")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "PiDigiCam:TH_button")
-		(at 191.77 43.18 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a9c8b5fb-182e-4c5f-bb53-ca5e4c01cfb0")
-		(property "Reference" "SW1"
-			(at 212.09 33.02 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Value" "TH_button"
-			(at 212.09 35.56 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Footprint" "PiDigiCamFoot:TH_button"
-			(at 191.77 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "1825910-6"
-			(at 191.77 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 191.77 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "URL" "https://www.digikey.com/en/products/detail/te-connectivity-alcoswitch-switches/1825910-6/1632536"
-			(at 191.77 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2e8ac1b1-4da6-42bd-948a-805bd1622978")
-		)
-		(pin "4"
-			(uuid "c0810d9c-ba27-4338-80a6-a9ddd26a87f7")
-		)
-		(pin "3"
-			(uuid "439f0586-d71e-4556-a18b-efb17f0c9f1b")
-		)
-		(pin "2"
-			(uuid "472ed2ad-06e1-4f83-9082-53f173830c7c")
-		)
-		(instances
-			(project "DigiPiCam"
-				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
-					(reference "SW1")
 					(unit 1)
 				)
 			)
@@ -17327,6 +20541,106 @@
 			(project "DigiPiCam"
 				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
 					(reference "#PWR022")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "TH_button_1")
+		(lib_id "PiDigiCam:TH_button")
+		(at 191.77 43.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "af7699fd-8df2-453d-af8d-4c106fa61bb8")
+		(property "Reference" "SW1"
+			(at 212.09 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "TH_button"
+			(at 212.09 35.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "PiDigiCamFoot:TH_button"
+			(at 191.77 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "1825910-6"
+			(at 191.77 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 191.77 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "URL" "https://www.digikey.com/en/products/detail/te-connectivity-alcoswitch-switches/1825910-6/1632536"
+			(at 191.77 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "a8678a53-df6d-44ca-96c2-77bc61788315")
+		)
+		(pin "2"
+			(uuid "d0904b6c-1530-42d1-9a2d-fa4979954e0c")
+		)
+		(pin "4"
+			(uuid "8f9b2894-ca47-4a79-b559-a6ecb62bd636")
+		)
+		(pin "1"
+			(uuid "3bf6ff3e-bf28-488d-b129-b6b85963d504")
+		)
+		(instances
+			(project "DigiPiCam"
+				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
+					(reference "SW1")
 					(unit 1)
 				)
 			)
@@ -17833,100 +21147,6 @@
 		)
 	)
 	(symbol
-		(lib_id "PiDigiCam:C15p_0603")
-		(at 298.45 58.42 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "bba3c2dd-b0f9-4596-a8dc-21f98cb5acc0")
-		(property "Reference" "C18"
-			(at 290.576 61.214 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "C15p_0603"
-			(at 282.194 64.008 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "PiDigiCamFoot:C_0603"
-			(at 298.45 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "GRM188R61E475KE11D"
-			(at 298.45 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 298.45 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "URL" "https://www.digikey.com/en/products/detail/murata-electronics/GRM188R61E475KE11D/3900465"
-			(at 298.45 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "3b8220e1-597b-4ad2-b312-eaea2bc9d1e2")
-		)
-		(pin "1"
-			(uuid "bf2129de-be4e-49d2-9a18-06af5f19b4bd")
-		)
-		(instances
-			(project "DigiPiCam"
-				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
-					(reference "C18")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:Conn_01x04_Socket")
 		(at 292.1 358.14 0)
 		(unit 1)
@@ -18172,6 +21392,99 @@
 		)
 	)
 	(symbol
+		(lib_id "PiDigiCam:R1k_0603")
+		(at 495.3 341.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c8f09587-230d-4d46-8a93-5cbf5d4c202b")
+		(property "Reference" "R14"
+			(at 501.65 335.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "R1k_0603"
+			(at 501.65 337.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "PiDigiCamFoot:R_0603"
+			(at 495.3 341.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "CRCW06031K00FKEA"
+			(at 495.3 341.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 495.3 341.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "URL" "https://www.digikey.com/en/products/detail/vishay-dale/CRCW06031K00FKEA/1174668"
+			(at 495.3 341.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ae39457c-c3da-4dba-9d1d-03889042ac3d")
+		)
+		(pin "2"
+			(uuid "72202712-7e1a-4f78-839d-9b766fed9fad")
+		)
+		(instances
+			(project "DigiPiCam"
+				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
+					(reference "R14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 59.69 346.71 90)
 		(unit 1)
@@ -18340,6 +21653,99 @@
 			(project "DigiPiCam"
 				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
 					(reference "C17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PiDigiCam:R1k_0603")
+		(at 347.98 54.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ca8bc0f1-413a-4b68-930e-4495e469a1f8")
+		(property "Reference" "R8"
+			(at 354.33 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "R1k_0603"
+			(at 354.33 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "PiDigiCamFoot:R_0603"
+			(at 347.98 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "CRCW06031K00FKEA"
+			(at 347.98 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 347.98 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "URL" "https://www.digikey.com/en/products/detail/vishay-dale/CRCW06031K00FKEA/1174668"
+			(at 347.98 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f5298fc4-01a9-4daa-b3ad-06aa7affe189")
+		)
+		(pin "2"
+			(uuid "5744fd1b-2207-4576-a392-3981218c7c49")
+		)
+		(instances
+			(project "DigiPiCam"
+				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -18946,6 +22352,179 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 267.97 171.45 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ceef219f-2476-4537-98f0-2fe538821509")
+		(property "Reference" "#FLG02"
+			(at 267.97 173.355 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 267.97 176.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 267.97 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 267.97 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 267.97 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bf7336be-a136-48b7-b4cb-742fc471ce6c")
+		)
+		(instances
+			(project "DigiPiCam"
+				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
+					(reference "#FLG02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PiDigiCam:R1k_0603")
+		(at 440.69 297.18 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cf7da5db-45b8-4f1b-aac7-ba62a4350511")
+		(property "Reference" "R9"
+			(at 443.23 302.2599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "R1k_0603"
+			(at 443.23 304.7999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "PiDigiCamFoot:R_0603"
+			(at 440.69 297.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "CRCW06031K00FKEA"
+			(at 440.69 297.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 440.69 297.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "URL" "https://www.digikey.com/en/products/detail/vishay-dale/CRCW06031K00FKEA/1174668"
+			(at 440.69 297.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0d8befd2-0b16-4300-a5bb-2cbd9c9ef671")
+		)
+		(pin "2"
+			(uuid "cb5a4e13-d51f-437c-a6ff-6eb5a211503a")
+		)
+		(instances
+			(project "DigiPiCam"
+				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
+					(reference "R9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "PiDigiCam:C100n_0402")
 		(at 341.63 127 270)
 		(unit 1)
@@ -19034,6 +22613,101 @@
 			(project "DigiPiCam"
 				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
 					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PiDigiCam:C15p_0603")
+		(at 298.45 58.42 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d0703451-71d0-4121-b967-b395f0158988")
+		(property "Reference" "C18"
+			(at 302.26 60.9599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C15p_0603"
+			(at 302.26 63.4999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "PiDigiCamFoot:C_0603"
+			(at 298.45 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "GRM1555C1H150JA01D"
+			(at 298.45 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 298.45 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "URL" "https://www.digikey.com/en/products/detail/murata-electronics/GRM1555C1H150JA01D/2791374"
+			(at 298.45 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3104d6e4-c61a-483c-82ac-a27f1c0fffcb")
+		)
+		(pin "2"
+			(uuid "59d5ed11-4329-402c-a2d6-725686dbf8b7")
+		)
+		(instances
+			(project "DigiPiCam"
+				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -19300,6 +22974,99 @@
 			(project "DigiPiCam"
 				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
 					(reference "C21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PiDigiCam:R1k_0603")
+		(at 403.86 388.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d5ff1fe2-c693-41f1-a71e-d4c0c6e80f01")
+		(property "Reference" "R18"
+			(at 410.21 382.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "R1k_0603"
+			(at 410.21 384.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "PiDigiCamFoot:R_0603"
+			(at 403.86 388.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "CRCW06031K00FKEA"
+			(at 403.86 388.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 403.86 388.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "URL" "https://www.digikey.com/en/products/detail/vishay-dale/CRCW06031K00FKEA/1174668"
+			(at 403.86 388.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "faaf3e91-f243-4a98-a868-b3c28df2e06e")
+		)
+		(pin "2"
+			(uuid "3400cb9a-793b-4597-b833-4ecc79100378")
+		)
+		(instances
+			(project "DigiPiCam"
+				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
+					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -19666,6 +23433,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 455.93 368.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "df15778d-4ca1-485b-ba3e-6f354068b3e2")
+		(property "Reference" "#PWR064"
+			(at 455.93 374.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 455.93 373.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 455.93 368.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 455.93 368.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 455.93 368.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3bae106c-5d57-4b2b-89fe-22557e33b74b")
+		)
+		(instances
+			(project "DigiPiCam"
+				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
+					(reference "#PWR064")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "PiDigiCam:I3.3u_0806")
 		(at 300.99 170.18 90)
 		(unit 1)
@@ -19839,6 +23684,105 @@
 		)
 	)
 	(symbol
+		(lib_id "PiDigiCam:TH_button")
+		(at 367.03 236.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e7811dc7-c3ca-43ed-a03c-e42b9e0ff3f9")
+		(property "Reference" "SW2"
+			(at 387.35 226.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "TH_button"
+			(at 387.35 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "PiDigiCamFoot:TH_button"
+			(at 367.03 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "1825910-6"
+			(at 367.03 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 367.03 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "URL" "https://www.digikey.com/en/products/detail/te-connectivity-alcoswitch-switches/1825910-6/1632536"
+			(at 367.03 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "960bdbb6-0dee-4d6f-972c-757461675ee5")
+		)
+		(pin "3"
+			(uuid "ed95b5d6-12d0-4d02-835c-3f604c515632")
+		)
+		(pin "4"
+			(uuid "8cd3cc55-f3e0-4b19-b74f-960487fa276e")
+		)
+		(pin "1"
+			(uuid "f840d9c4-a47b-46fc-9d8c-e02642f92165")
+		)
+		(instances
+			(project "DigiPiCam"
+				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
+					(reference "SW2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 322.58 134.62 0)
 		(unit 1)
@@ -20004,226 +23948,6 @@
 		)
 	)
 	(symbol
-		(lib_id "PiDigiCam:USB_C_Port")
-		(at 69.85 226.06 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ed40a9af-6987-420e-9589-2e051b0b3466")
-		(property "Reference" "J1"
-			(at 69.85 208.28 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "USB_C_Port"
-			(at 69.85 210.82 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "PiDigiCamFoot:USB_C_Port"
-			(at 69.85 226.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/USB4105-GF-A-120_GCT.pdf"
-			(at 69.85 226.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Description" "USB-C (USB TYPE-C) USB 2.0 Receptacle Connector 24 (16+8 Dummy) Position Surface Mount, Right Angle; Through Hole"
-			(at 69.85 226.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/USB4105-GF-A-120_GCT.pdf"
-			(at 69.85 226.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER" "GCT"
-			(at 69.85 226.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" "3.31mm"
-			(at 69.85 226.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MPN" "USB4105-GF-A-120"
-			(at 69.85 226.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "PARTREV" "B3"
-			(at 69.85 226.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/USB4105-GF-A-120/Global+Connector+Technology/view-part/"
-			(at 69.85 226.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "STANDARD" "Manufacturer Recommendations"
-			(at 69.85 226.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "URL" "https://www.digikey.com/en/products/detail/gct/USB4105-GF-A-120/14559037"
-			(at 69.85 226.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "SH4"
-			(uuid "3c10c2c1-cbb5-4d28-85b5-ddf8fc0bc5ab")
-		)
-		(pin "SH3"
-			(uuid "3cb4e212-e51e-42a9-83b4-73e659bde225")
-		)
-		(pin "B5"
-			(uuid "97808e45-7f1e-4586-b243-cc5f7fe5a747")
-		)
-		(pin "B4_A9"
-			(uuid "c17e3b77-c850-42b8-9043-e8fb0d14ff86")
-		)
-		(pin "A4_B9"
-			(uuid "e4bd7de5-ba42-47b9-adeb-89150d2c192e")
-		)
-		(pin "A6"
-			(uuid "56851e3a-067e-4652-9588-bbda00384f87")
-		)
-		(pin "A1_B12"
-			(uuid "713ae4bf-7e23-4fb4-ba3f-73fd93a47044")
-		)
-		(pin "A5"
-			(uuid "219184fc-b027-479d-b4d3-294ebcdb3e5e")
-		)
-		(pin "A8"
-			(uuid "ede04ab5-c8f4-454a-b59c-14bf85c3069f")
-		)
-		(pin "B8"
-			(uuid "a3fa4cd0-e454-4bfc-8fe3-e105d6098332")
-		)
-		(pin "B6"
-			(uuid "f6a8b711-40e9-4aad-a10d-7fd463e2d011")
-		)
-		(pin "B7"
-			(uuid "ca25a0cb-8908-4b89-aef4-66dee52b6b6d")
-		)
-		(pin "SH2"
-			(uuid "7e9a81f5-46d8-4a50-a680-6a6fcb2e3e47")
-		)
-		(pin "SH1"
-			(uuid "5de57b4d-4ce4-4b01-ab0c-e8427a623fd6")
-		)
-		(pin "A7"
-			(uuid "3f1b662c-51c8-44d9-9445-7e28120010f1")
-		)
-		(pin "B1_A12"
-			(uuid "d2e59e47-bc08-4d69-97b9-da81ec0ba50a")
-		)
-		(instances
-			(project "DigiPiCam"
-				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
-					(reference "J1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 359.41 134.62 0)
 		(unit 1)
@@ -20378,6 +24102,101 @@
 		)
 	)
 	(symbol
+		(lib_id "PiDigiCam:R1k_0603")
+		(at 430.53 391.16 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f0e8bcfb-e224-49e7-beb5-a436d8c17e26")
+		(property "Reference" "R15"
+			(at 433.07 396.2399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "R1k_0603"
+			(at 433.07 398.7799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "PiDigiCamFoot:R_0603"
+			(at 430.53 391.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "CRCW06031K00FKEA"
+			(at 430.53 391.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 430.53 391.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "URL" "https://www.digikey.com/en/products/detail/vishay-dale/CRCW06031K00FKEA/1174668"
+			(at 430.53 391.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f96fcd2e-f5da-463b-9497-74381ce88430")
+		)
+		(pin "2"
+			(uuid "32cbd560-0940-421d-a9da-f4d55892f727")
+		)
+		(instances
+			(project "DigiPiCam"
+				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
+					(reference "R15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 90.17 254 0)
 		(unit 1)
@@ -20457,7 +24276,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 153.67 229.87 0)
+		(at 153.67 231.14 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20468,7 +24287,7 @@
 		(fields_autoplaced yes)
 		(uuid "f2362581-e0db-480f-8843-8856bb8d104e")
 		(property "Reference" "#PWR038"
-			(at 153.67 236.22 0)
+			(at 153.67 237.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20479,7 +24298,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 153.67 234.95 0)
+			(at 153.67 236.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20489,7 +24308,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 153.67 229.87 0)
+			(at 153.67 231.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20500,7 +24319,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 153.67 229.87 0)
+			(at 153.67 231.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20511,7 +24330,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 153.67 229.87 0)
+			(at 153.67 231.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20621,6 +24440,184 @@
 			(project "DigiPiCam"
 				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
 					(reference "R5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PiDigiCam:TH_button")
+		(at 363.22 394.97 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f48671c7-295f-4e57-8270-397469a26dce")
+		(property "Reference" "SW7"
+			(at 383.54 384.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "TH_button"
+			(at 383.54 387.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "PiDigiCamFoot:TH_button"
+			(at 363.22 394.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "1825910-6"
+			(at 363.22 394.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 363.22 394.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "URL" "https://www.digikey.com/en/products/detail/te-connectivity-alcoswitch-switches/1825910-6/1632536"
+			(at 363.22 394.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "748203bf-9a48-4008-bd18-e8f07b7d8350")
+		)
+		(pin "3"
+			(uuid "e2912877-514f-47b9-a2c6-f7487bf108e8")
+		)
+		(pin "4"
+			(uuid "5fb577ae-6c06-4adb-b7c2-1748be525d9a")
+		)
+		(pin "1"
+			(uuid "be8ebb94-2ed5-471b-9e96-7e96964003c5")
+		)
+		(instances
+			(project "DigiPiCam"
+				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
+					(reference "SW7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 508 341.63 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f49c39f0-1a48-41d8-8328-5f7787057ba2")
+		(property "Reference" "#PWR065"
+			(at 504.19 341.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 511.81 341.6299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 508 341.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 508 341.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 508 341.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f28e0011-411f-45ae-94c6-5693a4b828fd")
+		)
+		(instances
+			(project "DigiPiCam"
+				(path "/d79c3804-8401-4747-b94e-be35871b36f6"
+					(reference "#PWR065")
 					(unit 1)
 				)
 			)

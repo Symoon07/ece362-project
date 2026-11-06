@@ -706,24 +706,6 @@
 				)
 			)
 			(pin unspecified line
-				(at 0 0 0)
-				(length 7.62)
-				(name "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin unspecified line
 				(at 0 -2.54 0)
 				(length 7.62)
 				(name "2"
@@ -770,6 +752,26 @@
 					)
 				)
 				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "12Mhz_Crystal_1_1"
+			(pin output line
+				(at 0 0 0)
+				(length 7.62)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -926,7 +928,9 @@
 					(type none)
 				)
 			)
-			(pin bidirectional line
+		)
+		(symbol "3V3LDO_1_1"
+			(pin power_in line
 				(at 0 -16.51 90)
 				(length 7.62)
 				(name "ADJUST/GROUND"
@@ -944,7 +948,7 @@
 					)
 				)
 			)
-			(pin output line
+			(pin unspecified line
 				(at 25.4 1.27 180)
 				(length 7.62)
 				(name "OUTPUT"
@@ -962,7 +966,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin power_in line
 				(at -24.13 0 0)
 				(length 7.62)
 				(name "INPUT"
@@ -980,9 +984,7 @@
 					)
 				)
 			)
-		)
-		(symbol "3V3LDO_1_1"
-			(pin output line
+			(pin power_out line
 				(at 25.4 -2.54 180)
 				(length 7.62)
 				(name "OUTPUT"
@@ -1589,7 +1591,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "GRM188R61E475KE11D"
+		(property "Datasheet" "GRM1555C1H150JA01D"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1612,7 +1614,7 @@
 				)
 			)
 		)
-		(property "URL" "https://www.digikey.com/en/products/detail/murata-electronics/GRM188R61E475KE11D/3900465"
+		(property "URL" "https://www.digikey.com/en/products/detail/murata-electronics/GRM1555C1H150JA01D/2791374"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1623,7 +1625,7 @@
 				)
 			)
 		)
-		(property "ki_keywords" "GRM188R61E475KE11D"
+		(property "ki_keywords" "GRM1555C1H150JA01D"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5792,7 +5794,9 @@
 					(type none)
 				)
 			)
-			(pin unspecified line
+		)
+		(symbol "TH_button_1_1"
+			(pin bidirectional line
 				(at 0 0 0)
 				(length 7.62)
 				(name "1"
@@ -5810,7 +5814,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin bidirectional line
 				(at 0 -7.62 0)
 				(length 7.62)
 				(name "2"
@@ -5828,7 +5832,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin bidirectional line
 				(at 40.64 0 180)
 				(length 7.62)
 				(name "3"
@@ -5846,7 +5850,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin bidirectional line
 				(at 40.64 -7.62 180)
 				(length 7.62)
 				(name "4"
@@ -6059,24 +6063,6 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at 20.32 10.16 180)
-				(length 5.08)
-				(name "VBUS"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "A4_B9"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
 			(pin bidirectional line
 				(at -20.32 5.08 0)
 				(length 5.08)
@@ -6160,24 +6146,6 @@
 					)
 				)
 				(number "B1_A12"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 20.32 7.62 180)
-				(length 5.08)
-				(name "VBUS__1"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "B4_A9"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -6322,6 +6290,44 @@
 					)
 				)
 				(number "SH4"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+		)
+		(symbol "USB_C_Port_1_0"
+			(pin power_out line
+				(at 20.32 10.16 180)
+				(length 5.08)
+				(name "VBUS"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "A4_B9"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin unspecified line
+				(at 20.32 7.62 180)
+				(length 5.08)
+				(name "VBUS__1"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "B4_A9"
 					(effects
 						(font
 							(size 1.016 1.016)
