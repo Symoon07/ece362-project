@@ -1,0 +1,18 @@
+Minmea: https://github.com/kosma/minmea
+Commit: c43c9e7c5ed788122a9d8a5445679e1594f8a030
+Retrieved: 2026-11-10
+License: WTFPL version 2 (see COPYING).
+Included files: minmea.c, minmea.h, COPYING.
+Local changes:
+- Converted // comments to /* */ to follow project style.
+- Guarded fractional scale multiplication against integer overflow, using
+  the existing truncation behavior when extra precision no longer fits.
+- Added MINMEA_NO_TIMEGM to omit the unused minmea_gettime() helper on
+  embedded C libraries without timegm(). GPS uses individual UTC fields.
+
+This pure C NMEA parser supports the NEO-6M's RMC output. Hardware UART,
+DMA, and receiver configuration remain in src/gps.c.
+Alternative researched: https://github.com/mikalhart/TinyGPSPlus
+TinyGPSPlus targets Arduino/C++; Minmea fits this Pico SDK C project.
+Receiver protocol reference:
+https://content.u-blox.com/sites/default/files/products/documents/u-blox6_ReceiverDescrProtSpec_(GPS.G6-SW-10018)_Public.pdf
