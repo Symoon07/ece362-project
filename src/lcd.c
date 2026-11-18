@@ -10,23 +10,19 @@
 #define PIN_SCK 38
 
 #define CS_NUM  37
-#define DC_NUM    x
-#define RESET_NUM x
+#define DC_NUM    35
+#define RESET_NUM 34
 
 
 //#define PIN_CS x
 int DMA_CH_LCD;
 //#define DMA_CH_BUFFER x
 //#define SCREEN_ADDR x
-#define RAM_ADDR x 
+//#define RAM_ADDR x 
 lcd_dev_t lcddev;
 
 spi_inst_t *SPI = spi0; // Use SPI1 for the LCD
 
-
-#define CS_BIT  (1<<CS_NUM)
-#define RESET_BIT (1<<RESET_NUM)
-#define DC_BIT (1<<DC_NUM)
 
 #define CS_HIGH  do { gpio_put(CS_NUM, 1); } while(0)
 #define CS_LOW   do { gpio_put(CS_NUM, 0); } while(0)
@@ -51,29 +47,20 @@ void init_spi_lcd() {
     // initialize SPI1 with 48 MHz clock
     gpio_set_function(PIN_SCK, GPIO_FUNC_SPI);
     gpio_set_function(PIN_SDI, GPIO_FUNC_SPI);
-    spi_init(spi0, 48 * 1000 * 1000);
+    spi_init(spi0, 10 * 1000 * 1000);
     spi_set_format(spi0, 8, SPI_CPOL_0, SPI_CPHA_0, SPI_MSB_FIRST); 
 }
 
 static void tft_select(int val)
 {
+    while (spi_is_busy(SPI));
+
     if (val == 0) {
-        while(spi_is_busy(SPI));
         CS_HIGH;
     } else {
-        while((sio_hw->gpio_in & CS_BIT) == 0) {
-            ; // If CS is already low, this is an error.  Loop forever.
-            // This has happened because something called a drawing subroutine
-            // while one was already in process.  For instance, the main()
-            // subroutine could call a long-running LCD_DrawABC function,
-            // and an ISR interrupts it and calls another LCD_DrawXYZ function.
-            // This is a common mistake made by students.
-            // This is what catches the problem early.
-        }
         CS_LOW;
     }
 }
-
 // If val is non-zero, set nRESET low to reset the display.
 static void tft_reset(int val)
 {
@@ -87,11 +74,30 @@ static void tft_reset(int val)
 // If
 static void tft_reg_select(int val)
 {
-    if (val == 1) { // select registers
-        DC_LOW; // clear
-    } else { // select data
-        DC_HIGH; // set
+    while (spi_is_busy(SPI));
+
+    if (val == 1) {
+        DC_LOW;
+    } else {
+        DC_HIGH;
     }
+}
+
+void LCD_Clear(u16 Color)
+{
+    lcddev.select(1);
+    unsigned int i,m;
+    LCD_SetWindow(0,0,lcddev.width-1,lcddev.height-1);
+    LCD_WriteData16_Prepare();
+    for(i=0;i<lcddev.height;i++)
+    {
+        for(m=0;m<lcddev.width;m++)
+        {
+            LCD_WriteData16(Color);
+        }
+    }
+    LCD_WriteData16_End();
+    lcddev.select(0);
 }
 
 
@@ -148,6 +154,7 @@ void LCD_WriteData16(u16 data)
 // Finish writing 16-bit data
 void LCD_WriteData16_End()
 {
+    while (spi_is_busy(SPI));
     spi_set_format(SPI, 8, SPI_CPOL_0, SPI_CPHA_0, SPI_MSB_FIRST);
 }
 
@@ -337,27 +344,31 @@ void LCD_SetWindow(uint16_t xStart, uint16_t yStart, uint16_t xEnd, uint16_t yEn
 }
 
 
-void init_dma_lcd() {
-    DMA_CH_LCD = dma_claim_unused_channel(true);
-    dma_channel_config conf = dma_channel_get_default_config(DMA_CH_LCD); // to configure the channel
-    //dma_channel_claim(DMA_CH_LCD);
-    dma_channel_set_write_addr(DMA_CH_LCD, &spi0_hw->dr, false); // the write addr the screen
-    channel_config_set_transfer_data_size(&conf, DMA_SIZE_16); // two bytes at a time
-    //when actually calling dma for spi, make sure to change the spi from 8 bits to
-    channel_config_set_read_increment(&conf, true); // increment in the buffer to get every pixel
-    channel_config_set_dreq(&conf, DREQ_SPI0_TX); // enable the spi to controll transfer rate
+// void init_dma_lcd() {
+//     DMA_CH_LCD = dma_claim_unused_channel(true);
+//     dma_channel_config conf = dma_channel_get_default_config(DMA_CH_LCD); // to configure the channel
+//     //dma_channel_claim(DMA_CH_LCD);
+//     dma_channel_set_write_addr(DMA_CH_LCD, &spi0_hw->dr, false); // the write addr the screen
+//     channel_config_set_transfer_data_size(&conf, DMA_SIZE_16); // two bytes at a time
+//     //when actually calling dma for spi, make sure to change the spi from 8 bits to
+//     channel_config_set_read_increment(&conf, true); // increment in the buffer to get every pixel
+//     channel_config_set_dreq(&conf, DREQ_SPI0_TX); // enable the spi to controll transfer rate
     
-    dma_channel_set_read_addr(DMA_CH_LCD, RAM_ADDR, false); // the read addr the ram buffer
-    dma_channel_set_transfer_count(DMA_CH_LCD, 76800, false); // every pixel 320X240
-    dma_channel_set_config(DMA_CH_LCD, &conf, false); // sets the configuration above
-}
+//     dma_channel_set_read_addr(DMA_CH_LCD, RAM_ADDR, false); // the read addr the ram buffer
+//     dma_channel_set_transfer_count(DMA_CH_LCD, 76800, false); // every pixel 320X240
+//     dma_channel_set_config(DMA_CH_LCD, &conf, false); // sets the configuration above
+// }
 
 int main() {
     init_spi_lcd();
     LCD_Setup();
-    LCD_Clear(0x0000);
-    init_dma_lcd();
+    LCD_Clear(0xFFFF);
+    //init_dma_lcd();
     while(true){
+        LCD_Clear(0xF800);  // Red
+        sleep_ms(1000);
 
+        LCD_Clear(0x001F);  // Blue
+        sleep_ms(1000);
     }
 }
