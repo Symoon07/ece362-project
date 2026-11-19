@@ -31,6 +31,13 @@ spi_inst_t *SPI = spi0; // Use SPI1 for the LCD
 #define DC_HIGH do { gpio_put(DC_NUM, 1); } while(0)
 #define DC_LOW  do { gpio_put(DC_NUM, 0); } while(0)
 
+void LCD_SetWindow(uint16_t xStart, uint16_t yStart,
+                   uint16_t xEnd, uint16_t yEnd);
+
+void LCD_WriteData16_Prepare(void);
+void LCD_WriteData16(u16 data);
+void LCD_WriteData16_End(void);
+
 void init_spi_lcd() {
     gpio_set_function(CS_NUM, GPIO_FUNC_SIO);
     gpio_set_function(DC_NUM, GPIO_FUNC_SIO);
@@ -135,28 +142,28 @@ void LCD_WR_DATA(uint8_t data)
 }
 
 // Prepare to write 16-bit data to the LCD
-void LCD_WriteData16_Prepare()
+void LCD_WriteData16_Prepare(void)
 {
-    // Set to data mode
     lcddev.reg_select(0);
-    spi_set_format(SPI, 16, SPI_CPOL_0, SPI_CPHA_0, SPI_MSB_FIRST);
-    // SPI->CR2 |= SPI_CR2_DS;
+}
+
+void LCD_WriteData16_End(void)
+{
+    while (spi_is_busy(SPI));
 }
 
 // Write 16-bit data
 void LCD_WriteData16(u16 data)
 {
-    uint16_t buf[1];
-    buf[0] = data;
-    spi_write16_blocking(SPI, buf, 1);
+    uint8_t buf[2] = {
+        (uint8_t)(data >> 8),
+        (uint8_t)(data & 0xFF)
+    };
+
+    spi_write_blocking(SPI, buf, 2);
 }
 
 // Finish writing 16-bit data
-void LCD_WriteData16_End()
-{
-    while (spi_is_busy(SPI));
-    spi_set_format(SPI, 8, SPI_CPOL_0, SPI_CPHA_0, SPI_MSB_FIRST);
-}
 
 // Select an LCD "register" and write 8-bit data to it.
 void LCD_WriteReg(uint8_t LCD_Reg, uint16_t LCD_RegValue)
@@ -359,16 +366,3 @@ void LCD_SetWindow(uint16_t xStart, uint16_t yStart, uint16_t xEnd, uint16_t yEn
 //     dma_channel_set_config(DMA_CH_LCD, &conf, false); // sets the configuration above
 // }
 
-int main() {
-    init_spi_lcd();
-    LCD_Setup();
-    LCD_Clear(0xFFFF);
-    //init_dma_lcd();
-    while(true){
-        LCD_Clear(0xF800);  // Red
-        sleep_ms(1000);
-
-        LCD_Clear(0x001F);  // Blue
-        sleep_ms(1000);
-    }
-}
