@@ -1,0 +1,24 @@
+.program camera_capture
+
+.define public pclk 8
+.define public vsync 9
+.define public href 10
+
+    pull block
+    out x, 32
+    wait 0 pin vsync
+    wait 1 pin vsync
+
+line:
+    wait 1 pin href
+.wrap_target
+pixel:
+    wait 0 pin pclk
+    wait 1 pin pclk
+    jmp pin sample
+    jmp x-- line
+public done:
+    jmp done
+sample:
+    in pins, 8
+.wrap
