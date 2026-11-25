@@ -1,8 +1,11 @@
 // camera header
 
+#ifndef CAMERA_H
+#define CAMERA_H
+
 // registers and meta is from:
 // https://github.com/adafruit/Adafruit_OV7670
-// used under MIT licence
+// MIT license in doc/Adafruit_OV7670-LICENSE.txt
 
 // libs
 #include <stdio.h>
@@ -12,24 +15,23 @@
 #include "constants.h"
 
 // defines, pins
-// TODO: add final values for these
 // first data port
-#define CAM_D0 1
+#define CAM_D0 3
 
 // clock ports
-#define CAM_XCLK 2
-#define CAM_PCLK 3
-#define CAM_HREF 4
-#define CAM_VSYNC 5
+#define CAM_XCLK 14
+#define CAM_PCLK 11
+#define CAM_HREF 13
+#define CAM_VSYNC 12
 
 // system ports
 // reset is actually n_rst, and will reset when low
-#define CAM_RESET 6
-#define CAM_PWDN 7
+#define CAM_RESET 18
+#define CAM_PWDN 15
 
 // sccd com ports
-#define CAM_SDA 8
-#define CAM_SCL 9
+#define CAM_SDA 16
+#define CAM_SCL 17
 
 // connectors, SCCD is approximate to i2c
 #define CAM_SCCD i2c0
@@ -278,17 +280,9 @@ static const OV7670_command OV7670_rgb[] =
             {0xFF, 0xFF}
         };
 
-static const OV7670_command OV7670_yuv[] =
-        {
-            // Manual output format, YUV, use full output range
-            {OV7670_REG_COM7, OV7670_COM7_YUV},
-            {OV7670_REG_COM15, OV7670_COM15_R00FF},
-            {0xFF, 0xFF}
-        };
-
 static const OV7670_command OV7670_init[] = {
         {OV7670_REG_TSLB, OV7670_TSLB_YLAST},    // No auto window
-        {OV7670_REG_COM10, OV7670_COM10_VS_NEG}, // -VSYNC (req by SAMD PCC)
+        {OV7670_REG_COM10, OV7670_COM10_VS_NEG}, // VSYNC high during active video
         {OV7670_REG_SLOP, 0x20},
         {OV7670_REG_GAM_BASE, 0x1C},
         {OV7670_REG_GAM_BASE + 1, 0x28},
@@ -308,7 +302,7 @@ static const OV7670_command OV7670_init[] = {
         {OV7670_REG_COM8,
          OV7670_COM8_FASTAEC | OV7670_COM8_AECSTEP | OV7670_COM8_BANDING},
         {OV7670_REG_GAIN, 0x00},
-        {OV7670_COM2_SSLEEP, 0x00},
+        {OV7670_REG_COM2, 0x00},
         {OV7670_REG_COM4, 0x00},
         {OV7670_REG_COM9, 0x20}, // Max AGC value
         {OV7670_REG_BD50MAX, 0x05},
@@ -390,50 +384,36 @@ static const OV7670_command OV7670_init[] = {
         {OV7670_REG_LAST + 1, 0x00},       // End-of-data marker
 };
 
-// variables
-
-// implement double buffering
-static uint8_t frame_buffer[2][BYTES_PER_FRAME];
-static volatile size_t write_frame_id = 0; // frame the dma should write into, may contain incomplete data
-static volatile size_t read_frame_id = 1; // frame that data shold be read from
-static volatile bool ready = false; // dma finished a new frame
-
-// pio rcv
-#define CAM_PIO pio0
-static size_t pio_state_machine = 0; // state machine number that will be responsible for running the pioasm
-
-// dma
-static size_t dma_channel = 999; // dma that will copy frame from pio rcv to `frame_buffer`
-
 // functions
 
 // top level camera init
-void init_camera_system(void);
+bool init_camera_system(void);
 
-// microcontroller side init
-void pio_dma_init(void);
+// High byte first. Returns NULL on failure. The buffer survives one more capture.
+const uint8_t* read_camera_frame(void);
 
 // set camera params
-// mode: 0=DONTCHANGE, 1=VGA, 2=QVGA, 3=QQVGA
-// format: 0=DONTCHANGE, 1=RGB565, 2=NOTIMPLEMENTED
+// mode: 0=DONTCHANGE, 2=QVGA, 3=QQVGA
+// format: 0=DONTCHANGE, 1=RGB565
 
 #define DONTCHANGE 0
 
-#define VGA 1
 #define QVGA 2
 #define QQVGA 3
 
 #define RGB565 1
 
-void set_camera_params(int mode, int format);
+bool set_camera_params(int mode, int format);
 
 // set camera size mode
-void set_size_mode(int mode);
+bool set_size_mode(int mode);
 
 // set camera output format mode
-void set_output_format(int mode);
+bool set_output_format(int format);
 
 // camera helper functions
 int write_to_cam_reg(OV7670_command command);
 int read_from_cam_reg(uint8_t reg);
-int write_list_to_cam(OV7670_command* list);
+int write_list_to_cam(const OV7670_command* list);
+
+#endif
