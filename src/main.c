@@ -3,13 +3,15 @@
 #include "gps.h"
 #include "camera.h"
 #include "lcd.h"
+#include "photo.h"
+#include "hardware/dma.h"
 
 #define GPS_INTERVAL_US 10000
 
-int main() {
+extern int DMA_CH_LCD;
+
+int main(void) {
     stdio_init_all();
-    gps_init();
-    init_camera_system();
 
     init_spi_lcd();
     init_dma_lcd();
@@ -36,3 +38,4 @@ int main() {
         tight_loop_contents();
     }
 }
+
