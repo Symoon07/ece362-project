@@ -5,6 +5,7 @@
 #include <math.h>  
 #include "hardware/dma.h"
 #include "lcd.h" 
+#include "photo.h"
 
 #define PIN_SDI 39   
 #define PIN_SCK 38
@@ -12,6 +13,7 @@
 #define CS_NUM  37
 #define DC_NUM    35
 #define RESET_NUM 34
+#define RAM_ADDR photo
 
 
 //#define PIN_CS x
@@ -21,7 +23,7 @@ int DMA_CH_LCD;
 //#define RAM_ADDR x 
 lcd_dev_t lcddev;
 
-spi_inst_t *SPI = spi0; // Use SPI1 for the LCD
+spi_inst_t *SPI = spi0; // using spi0 for display and spi1 for sd card
 
 
 #define CS_HIGH  do { gpio_put(CS_NUM, 1); } while(0)
@@ -351,18 +353,19 @@ void LCD_SetWindow(uint16_t xStart, uint16_t yStart, uint16_t xEnd, uint16_t yEn
 }
 
 
-// void init_dma_lcd() {
-//     DMA_CH_LCD = dma_claim_unused_channel(true);
-//     dma_channel_config conf = dma_channel_get_default_config(DMA_CH_LCD); // to configure the channel
-//     //dma_channel_claim(DMA_CH_LCD);
-//     dma_channel_set_write_addr(DMA_CH_LCD, &spi0_hw->dr, false); // the write addr the screen
-//     channel_config_set_transfer_data_size(&conf, DMA_SIZE_16); // two bytes at a time
-//     //when actually calling dma for spi, make sure to change the spi from 8 bits to
-//     channel_config_set_read_increment(&conf, true); // increment in the buffer to get every pixel
-//     channel_config_set_dreq(&conf, DREQ_SPI0_TX); // enable the spi to controll transfer rate
+void init_dma_lcd() {
+    DMA_CH_LCD = dma_claim_unused_channel(true);
+    dma_channel_config conf = dma_channel_get_default_config(DMA_CH_LCD); // to configure the channel
+    //dma_channel_claim(DMA_CH_LCD);
+    dma_channel_set_write_addr(DMA_CH_LCD, &spi0_hw->dr, false); // the write addr the screen
+    channel_config_set_transfer_data_size(&conf, DMA_SIZE_8); // two bytes at a time
+    //when actually calling dma for spi, make sure to change the spi from 8 bits to
+    channel_config_set_read_increment(&conf, true); // increment in the buffer to get every pixel
+    channel_config_set_dreq(&conf, DREQ_SPI0_TX); // enable the spi to controll transfer rate
+    channel_config_set_write_increment(&conf, false);
     
-//     dma_channel_set_read_addr(DMA_CH_LCD, RAM_ADDR, false); // the read addr the ram buffer
-//     dma_channel_set_transfer_count(DMA_CH_LCD, 76800, false); // every pixel 320X240
-//     dma_channel_set_config(DMA_CH_LCD, &conf, false); // sets the configuration above
-// }
+    dma_channel_set_read_addr(DMA_CH_LCD, RAM_ADDR, false); // the read addr the ram buffer
+    dma_channel_set_transfer_count(DMA_CH_LCD, 153600, false);
+    dma_channel_set_config(DMA_CH_LCD, &conf, false); // sets the configuration above
+}
 
