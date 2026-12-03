@@ -19,7 +19,7 @@ static int gps_dma_channel = -1;
 static uint read_index = 0;
 static char sentence[GPS_SENTENCE_SIZE];
 static uint sentence_length;
-static gps_fix_t current_fix = {.fix_age_ms = UINT32_MAX};
+static gps_fix_t current_fix = {.age_ms = UINT32_MAX};
 static uint64_t last_update_us;
 static bool have_sentence;
 
@@ -63,7 +63,6 @@ static void gps_init_dma(void) {
                          dma_encode_transfer_count_with_self_trigger(GPS_BUFFER_SIZE), true);
 }
 
-/* AI assisted */
 static bool gps_wait_ack(uint8_t command) {
     uint8_t reply[10] = {0};
     uint64_t deadline = time_us_64() + 1000000;
@@ -184,68 +183,35 @@ int gps_read_byte(void) {
     return byte;
 }
 
-static bool gps_coordinate(const struct minmea_float *raw, int limit, int32_t *out) {
-    if (raw->scale <= 0) return false;
-
-    int64_t value = raw->value;
-    if (value < 0) value = -value;
-    int64_t scale = raw->scale;
-    int64_t degrees = value / (100 * scale);
-    int64_t minutes = value % (100 * scale);
-    if (minutes >= 60 * scale || degrees > limit ||
-        (degrees == limit && minutes != 0)) return false;
-
-    /* NMEA degrees/minutes to degrees * 10^7, truncated toward zero. */
-    int64_t coordinate = degrees * 10000000 + minutes * 10000000 / (60 * scale);
-    *out = (int32_t)(raw->value < 0 ? -coordinate : coordinate);
-    return true;
-}
-
-static bool gps_datetime(const struct minmea_sentence_rmc *rmc, gps_datetime_t *out) {
-    const struct minmea_time *t = &rmc->time;
-    const struct minmea_date *d = &rmc->date;
-    if (t->hours < 0 || t->hours > 23 || t->minutes < 0 || t->minutes > 59 ||
-        t->seconds < 0 || t->seconds > 60 || t->microseconds < 0 ||
-        t->microseconds > 999999 || d->year < 0 || d->year > 99 ||
-        d->month < 1 || d->month > 12 || d->day < 1) return false;
-
-    /* RMC has a two-digit year; use the GPS era 1980 through 2079. */
-    int year = d->year >= 80 ? 1900 + d->year : 2000 + d->year;
-    static const uint8_t days[] = {31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31};
-    int max_day = days[d->month - 1];
-    if (d->month == 2 && year % 4 == 0 && (year % 100 != 0 || year % 400 == 0)) max_day++;
-    if (d->day > max_day) return false;
-
-    *out = (gps_datetime_t){
-        .year = year, .month = d->month, .day = d->day,
-        .hour = t->hours, .minute = t->minutes, .second = t->seconds,
-        .millisecond = t->microseconds / 1000
-    };
-    return true;
-}
-
 static void gps_parse_sentence(void) {
     struct minmea_sentence_rmc rmc;
     if (minmea_sentence_id(sentence, true) != MINMEA_SENTENCE_RMC ||
         !minmea_parse_rmc(&rmc, sentence)) return;
 
-    /* Minmea permits empty direction fields; don't turn them into zero degrees. */
-    union minmea_type type;
-    char status, ns, ew;
-    if (!minmea_scan(sentence, "t_c_c_c", &type, &status, &ns, &ew) ||
-        (status != 'A' && status != 'V')) return;
-
-    gps_fix_t next = {0};
-    next.utc_valid = gps_datetime(&rmc, &next.fix_utc);
-    next.position_valid = rmc.valid && (ns == 'N' || ns == 'S') &&
-        (ew == 'E' || ew == 'W') &&
-        gps_coordinate(&rmc.latitude, 90, &next.latitude_e7) &&
-        gps_coordinate(&rmc.longitude, 180, &next.longitude_e7);
-    if (!next.position_valid) {
-        next.latitude_e7 = 0;
-        next.longitude_e7 = 0;
+    gps_fix_t next_fix = {0};
+    float latitude = minmea_tocoord(&rmc.latitude);
+    float longitude = minmea_tocoord(&rmc.longitude);
+    /* Minmea returns NaN for missing coordinates. */
+    next_fix.position_valid = rmc.valid && isfinite(latitude) && isfinite(longitude);
+    if (next_fix.position_valid) {
+        next_fix.latitude = latitude;
+        next_fix.longitude = longitude;
     }
-    current_fix = next;
+
+    struct tm utc;
+    next_fix.utc_valid = minmea_getdatetime(&utc, &rmc.date, &rmc.time) == 0;
+    if (next_fix.utc_valid) {
+        next_fix.utc = (gps_datetime_t){
+            .year = utc.tm_year + 1900,
+            .month = utc.tm_mon + 1,
+            .day = utc.tm_mday,
+            .hour = utc.tm_hour,
+            .minute = utc.tm_min,
+            .second = utc.tm_sec,
+            .millisecond = rmc.time.microseconds / 1000
+        };
+    }
+    current_fix = next_fix;
     last_update_us = time_us_64();
     have_sentence = true;
 }
@@ -275,5 +241,5 @@ void gps_copy(gps_fix_t *fix) {
     if (fix == NULL) return;
     *fix = current_fix;
     uint64_t age_ms = have_sentence ? (time_us_64() - last_update_us) / 1000 : UINT32_MAX;
-    fix->fix_age_ms = age_ms > UINT32_MAX ? UINT32_MAX : (uint32_t)age_ms;
+    fix->age_ms = age_ms > UINT32_MAX ? UINT32_MAX : (uint32_t)age_ms;
 }
