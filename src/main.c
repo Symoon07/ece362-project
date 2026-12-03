@@ -13,6 +13,10 @@ extern int DMA_CH_LCD;
 int main(void) {
     stdio_init_all();
 
+    gps_init();
+
+    init_camera_system();
+
     init_spi_lcd();
     init_dma_lcd();
     LCD_Setup();
