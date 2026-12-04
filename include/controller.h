@@ -8,4 +8,8 @@
 #define ROW3 3
 #define ROW4 2
 
+extern volatile bool gallery_mode;
+extern volatile bool take_photo;
+extern volatile bool live_feed;
+
 void init_keypad(void);
