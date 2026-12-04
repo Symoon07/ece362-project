@@ -419,5 +419,6 @@ bool set_output_format(int format);
 int write_to_cam_reg(OV7670_command command);
 int read_from_cam_reg(uint8_t reg);
 int write_list_to_cam(const OV7670_command* list);
+uint8_t *get_gallery_buffer(void);
 
 #endif

@@ -209,3 +209,6 @@ int write_list_to_cam(const OV7670_command* list) {
     }
     return 0;
 }
+uint8_t *get_gallery_buffer(void){
+    return (uint8_t *)frame_buffer[write_frame_id];
+}
