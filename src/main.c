@@ -1,45 +1,45 @@
 #include <stdio.h>
 #include "pico/stdlib.h"
-#include "gps.h"
-#include "camera.h"
 #include "lcd.h"
-#include "photo.h"
-#include "hardware/dma.h"
-
-#define GPS_INTERVAL_US 10000
-
-extern int DMA_CH_LCD;
+#include "camera.h"
 
 int main(void) {
     stdio_init_all();
-
-    gps_init();
-
-    init_camera_system();
+    sleep_ms(2000);
 
     init_spi_lcd();
     init_dma_lcd();
     LCD_Setup();
 
-    lcddev.select(1);
-    LCD_SetWindow(0, 0, 239, 319);
-    LCD_WriteData16_Prepare();
+    printf("Initializing camera...\n");
 
-    dma_channel_start(DMA_CH_LCD);
-    dma_channel_wait_for_finish_blocking(DMA_CH_LCD);
+    if (!init_camera_system()) {
+        printf("Camera initialization failed\n");
+        return 1;
+    }
 
-    LCD_WriteData16_End();
-    lcddev.select(0);
+    printf("Camera initialized\n");
 
-    uint64_t next_gps_process = time_us_64();
 
-    while (true) {
-        uint64_t now = time_us_64();
-        if (now >= next_gps_process) {
-            gps_process();
-            next_gps_process = now + GPS_INTERVAL_US;
+    for (;;) {
+        uint64_t t1 = time_us_64();
+        const uint8_t *image = read_camera_frame();
+        uint64_t t2 = time_us_64();
+        if (image == NULL) {
+            printf("Camera capture failed\n");
+            continue;
         }
-        tight_loop_contents();
+
+        printf("Image captured\n");
+
+        display_image(image);
+
+        uint64_t t3 = time_us_64();
+
+        printf("Camera: %.2f ms | LCD: %.2f ms | FPS: %.2f\n",
+            (t2 - t1) / 1000.0,
+            (t3 - t2) / 1000.0,
+            1000000.0 / (t3 - t1));
     }
 }
 

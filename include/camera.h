@@ -18,20 +18,24 @@
 // first data port
 #define CAM_D0 3
 
-// clock ports
-#define CAM_XCLK 14
-#define CAM_PCLK 11
-#define CAM_HREF 13
-#define CAM_VSYNC 12
+// First data port (D0-D7: GPIO 10-17)
+#define CAM_D0 10
 
-// system ports
-// reset is actually n_rst, and will reset when low
-#define CAM_RESET 18
-#define CAM_PWDN 15
+// Clock ports
+#define CAM_XCLK 21
+#define CAM_PCLK 18
+#define CAM_HREF 20
+#define CAM_VSYNC 19
 
-// sccd com ports
-#define CAM_SDA 16
-#define CAM_SCL 17
+// System ports
+#define CAM_RESET 23
+#define CAM_PWDN 22
+
+// SCCB communication ports
+#define CAM_SDA 28
+#define CAM_SCL 29
+
+#define CAM_SCCD i2c0
 
 // connectors, SCCD is approximate to i2c
 #define CAM_SCCD i2c0
