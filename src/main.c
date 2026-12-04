@@ -3,6 +3,7 @@
 #include "lcd.h"
 #include "camera.h"
 #include "controller.h"
+#include "gps.h"
 int main(void){
     stdio_init_all();
     sleep_ms(2000);
@@ -17,6 +18,14 @@ int main(void){
         return 1;
     }
     printf("CAMERA INITIALIZATION PASSED\n");
+    printf("Initializing GPS\n");
+    if(gps_init()){
+        printf("GPS INITIALIZATION PASSED\n");
+    }
+    else{
+        printf("GPS CONFIGURATION FAILED\n");
+        printf("Continuing without guaranteed GPS reception\n");
+    }
     printf("Initializing controller\n");
     if(!init_controller()){
         printf("CONTROLLER INITIALIZATION FAILED\n");
@@ -25,6 +34,7 @@ int main(void){
     printf("CONTROLLER INITIALIZATION PASSED\n");
     printf("SYSTEM READY\n");
     while(1){
+        gps_process();
         update_controller();
     }
 }
