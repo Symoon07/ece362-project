@@ -39,6 +39,8 @@ void LCD_SetWindow(uint16_t xStart, uint16_t yStart,
 void LCD_WriteData16_Prepare(void);
 void LCD_WriteData16(u16 data);
 void LCD_WriteData16_End(void);
+void init_dma(void);
+void draw_image(const uint8_t *buffer);
 
 void init_spi_lcd() {
     gpio_set_function(CS_NUM, GPIO_FUNC_SIO);
@@ -56,7 +58,7 @@ void init_spi_lcd() {
     // initialize SPI1 with 48 MHz clock
     gpio_set_function(PIN_SCK, GPIO_FUNC_SPI);
     gpio_set_function(PIN_SDI, GPIO_FUNC_SPI);
-    spi_init(spi0, 10 * 1000 * 1000);
+    spi_init(spi0, 40 * 1000 * 1000);
     spi_set_format(spi0, 8, SPI_CPOL_0, SPI_CPHA_0, SPI_MSB_FIRST); 
 }
 
@@ -369,3 +371,16 @@ void init_dma_lcd() {
     dma_channel_set_config(DMA_CH_LCD, &conf, false); // sets the configuration above
 }
 
+void display_image(const uint8_t *buffer){
+    
+    lcddev.select(1);
+    LCD_SetWindow(0, 0, lcddev.width - 1, lcddev.height - 1);
+    LCD_WriteData16_Prepare();
+    dma_channel_set_read_addr(DMA_CH_LCD, buffer, false);
+    dma_channel_set_transfer_count(DMA_CH_LCD, 153600, false);
+    dma_channel_start(DMA_CH_LCD);
+    dma_channel_wait_for_finish_blocking(DMA_CH_LCD);
+    LCD_WriteData16_End();
+    lcddev.select(0);
+
+}

@@ -52,7 +52,7 @@ bool init_camera_system(void) {
 
     const OV7670_command timing[] = {
         {OV7670_REG_DBLV, 0},
-        {OV7670_REG_CLKRC, 1},
+        {OV7670_REG_CLKRC, 0},
         {0xFF, 0xFF}
     };
 
